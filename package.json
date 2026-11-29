@@ -1,0 +1,9 @@
+{
+  "name": "un-nouveau-depart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "valider": "node outils/valider-echantillon.js data/animaux.csv"
+  }
+}
