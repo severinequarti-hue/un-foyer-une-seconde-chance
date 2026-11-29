@@ -1,0 +1,545 @@
+siren,rna,nom,ville,code_postal,departement,latitude,longitude,site_url,verifie,source
+,,Arche de Noé : Refuge de Bellegarde,Bellegarde,01200,01,46.086,5.816,http://refugebellegarde.e-monsite.com/,0,repertoire_national_2026
+,,Les Chats trappés,Gex,01170,01,46.348,6.063,https://www.leschatstrappes.fr/page/1943238-presentation,0,repertoire_national_2026
+,,Refuge de la Bichardière,Dompierre sur Veyle,01240,01,46.087,5.206,https://www.spa-lyon.org/,0,repertoire_national_2026
+,,Refuge de SOS Animaux Pays de Gex,Gex,01170,01,46.330,6.080,http://sosanimauxpaysdegex.free.fr/,0,repertoire_national_2026
+,,SPA d'Oyonnax,Arbent,01100,01,46.297,5.687,https://spaoyonnax.fr/,0,repertoire_national_2026
+,,Refuge ADAO de la Picoterie,Crogis,02400,02,49.011,3.341,http://pruneau.free.fr/index.php,0,repertoire_national_2026
+,,Refuge SPA des Prés de Longuevalle - Laon,Laon,02000,02,49.555,3.634,https://www.la-spa.fr/etablissement/refuge-spa-de-laon-des-pres-de-longuevalle/,0,repertoire_national_2026
+,,Refuge UDA Noé de Beautor,Beautor,02800,02,49.658,3.339,https://chenil-animaux.e-monsite.com/,0,repertoire_national_2026
+,,Aide aux Ânes,Gipcy,03210,03,46.504,3.056,https://www.facebook.com/Aide-Aux-Anes-ezelopvang-157999724238538/,0,repertoire_national_2026
+,,Association C.H.E.V.A.L,Salindres,30340,03,44.167,4.170,https://www.refuge-cheval.com/,0,repertoire_national_2026
+,,Association Le GRAAL (Groupement de Réflexion et d'Action pour l'Animal —,Charenton-le-Pont,94220,03,48.827,2.404,https://www.graal-defenseanimale.org/,0,repertoire_national_2026
+,,Association Stéphane Lamart (défense des droits des animaux — service enquêtes),Boissy-Saint-Léger,94471,03,,,https://www.associationstephanelamart.com/,0,repertoire_national_2026
+,,La Société Protectrice des Animaux (La SPA) — siège national,Paris,75017,03,48.888,2.299,https://www.la-spa.fr/,0,repertoire_national_2026
+,,Penelope,Souvigny,03210,03,46.545,3.182,http://www.association-penelope.org/,0,repertoire_national_2026
+,,Refuge de la Buissonnière,Lusigny,03230,03,46.537,3.563,https://refugedubourbonnais.fr/,0,repertoire_national_2026
+,,Refuge SPA de Brugheas,Brugheas,03700,03,46.085,3.377,https://www.la-spa.fr/etablissement/refuge-spa-de-brugheas-vichy/,0,repertoire_national_2026
+,,SPA - Refuge de Montlucon,Montlucon,03100,03,46.369,2.596,https://www.la-spa.fr/etablissement/refuge-spa-de-montlucon-la-loue/,0,repertoire_national_2026
+,,ASPA — Association Secours et Protection des Animaux (Manosque),,,04,,,http://www.refuge-manosque.fr/,0,repertoire_national_2026
+,,APAHD — Association de Protection des Animaux sur la Haute-Durance (Embrun),Embrun,05200,05,,,https://refugeapahd.fr/,0,repertoire_national_2026
+,,Les Chats de Stella — Refuge Gireau (Vence),Vence,06140,06,43.717,7.136,http://www.leschatsdestella.com,0,repertoire_national_2026
+,,Refuge de Carros — Fondation Assistance aux Animaux,Carros,06510,06,43.768,7.197,https://refugedecarros.fr/ et page de la Fondation Assistance aux Animaux,0,repertoire_national_2026
+,,Refuge La Conca (Tourrette-Levens),Tourrette-Levens,06690,06,43.794,7.270,http://www.sda-nice.com/,0,repertoire_national_2026
+,,SPACA — Sauvetage Protection Animaux Côte d'Azur (Vence),Vence,06140,06,43.748,7.126,http://spacavence.wix.com/spaca,0,repertoire_national_2026
+,,Eyrieux Chats Libres,La Voulte-sur-Rhône,07800,07,44.800,4.779,https://eyrieuxchatslibres07.wixsite.com/website,0,repertoire_national_2026
+,,Le Chat Libre de Viviers,Viviers,07200,07,,,https://www.facebook.com/LeChatLibreDeViviers/,0,repertoire_national_2026
+,,SPA La Vivaroise,Savas,07430,07,45.304,4.691,http://spalavivaroise.wixsite.com/spa-la-vivaroise,0,repertoire_national_2026
+,,SPA Les Amandiers,Lavilledieu,07170,07,,,https://www.spa-lavilledieu.fr/,0,repertoire_national_2026
+,,Noé Val de Meuse,les mazures,08500,08,49.889,4.626,https://www.facebook.com/Noe-Val-de-Meuse-368723250225539/,0,repertoire_national_2026
+,,Refuge SPA de Cliron,Cliron,08090,08,49.822,4.599,https://www.la-spa.fr/etablissement/refuge-spa-de-cliron-charleville-mezieres/,0,repertoire_national_2026
+,,SOS Chats du Sedanais,Sedan,08200,08,49.709,4.955,https://www.soschatsdusedanais.fr/,0,repertoire_national_2026
+,,SOS Equidés,Floing,08200,08,49.723,4.931,https://www.facebook.com/sosequides.sosequides/,0,repertoire_national_2026
+,,L'école du chat de l'Aube,La Chapelle Saint Luc,10605,10,,,http://www.ecoleduchatdelaube.com/,0,repertoire_national_2026
+,,La maison de la nature - Les amis des bêtes,Troyes,10000,10,48.287,4.101,https://www.facebook.com/Refuge-Les-Amis-des-B%C3%AAtes-10-500536826768559/,0,repertoire_national_2026
+,,SOS Romilly Chiens,Romilly-sur-Seine,10100,10,48.512,3.698,http://sos-romilly-chiens.e-monsite.com/,0,repertoire_national_2026
+,,SPA de Menois-St Parres aux Tertres,St Parres aux Tertres,10410,10,48.282,4.123,https://www.facebook.com/La-SPA-refuge-de-St-Parres-1421315498190260/,0,repertoire_national_2026
+,,4 Pattes Sans Frontières,Aix-en-Provence,13100,13,43.548,5.456,"http://www.4pattessansfrontieres.fr/ (liste Ville de Marseille) Animaux / Services · chiens de petite taille — soins, éducation, vaccination, stérilisation, identification, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,ADA Rousset (Association pour la Défense des Animaux),Rousset,13790,13,43.484,5.615,"http://ada.rousset.free.fr/ (liste Ville de Marseille) Animaux / Services · chats errants de Rousset et Châteauneuf-le-Rouge — trappage-stérilisation, entretien des sites de chats libres (liste Ville de Marseille)",0,repertoire_national_2026
+,,ADPRF — Le Refuge d'Aix-en-Provence (défense et protection de la race féline),Aix-en-Provence,13100,13,43.534,5.464,"http://lerefugeaixenprovence.blogspot.fr/ (liste Ville de Marseille) Animaux / Services · chats — refuge, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,Association Refuge du Chat Libre,Marseille,13009,13,43.268,5.415,http://associationduchatlibre.vraiforum.com/ (liste Ville de Marseille),0,repertoire_national_2026
+,,CDA de Marseille et de Provence — Refuge de Cabriès,,,13,,,http://www.cda-cabries.org/,0,repertoire_national_2026
+,,Chatons Sans Toi (Marseille 14e),Marseille,13014,13,,,"http://amidecha.wix.com/chatons-sans-toi/ (liste Ville de Marseille) Animaux / Services · chatons et chats — familles d'accueil, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,Dispensaire SPA de Marseille,Marseille,13010,13,43.282,5.397,https://www.la-spa.fr/ (Annexe 1 SPA),0,repertoire_national_2026
+,,El Rancho « Les Canailles »,La Ciotat,13600,13,43.175,5.598,"https://www.facebook.com/ERLC13/ (liste Ville de Marseille) Animaux / Services · chiens, équidés, animaux de la ferme victimes de maltraitance ou d'abandon (liste Ville de Marseille)",0,repertoire_national_2026
+,,Le Refuge de l'Arbois,Aix-en-Provence,13100,13,43.501,5.324,https://fr-fr.facebook.com/refugedelarbois/,0,repertoire_national_2026
+,,Les 4 A de La Ciotat (chats),La Ciotat,13600,13,43.176,5.604,"https://fr-fr.facebook.com/Les-4A-de-La-Ciotat-chats-1648468265387060/ (liste Ville de Marseille) Animaux / Services · chats — adoption, chats libres (liste Ville de Marseille)",0,repertoire_national_2026
+,,Les Amis de SAM (Aix-en-Provence),Aix-en-Provence,13100,13,43.533,5.450,"https://www.lesamisdesam.org/fr/ (liste Ville de Marseille) Animaux / Services · soins, protection, recherche de familles d'adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,Les Chats-Lanques (chats de Luminy),Marseille,13001,13,43.297,5.380,"http://chatlanques.e-monsite.com/ (liste Ville de Marseille) Animaux / Services · chats de la cité universitaire de Luminy et de Marseille — stérilisation, tests FIV/FeLV, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,Les Furets des Calanques (NAC),Marseille,13008,13,43.251,5.388,"https://www.furetsdescalanques.fr/ (liste Ville de Marseille) Animaux / Services · furets (NAC) — prise en charge, soins, stérilisation, identification, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,Refuge de la DCMT (chevaux) — Fuveau,Fuveau,13710,13,43.447,5.562,"http://dcmtassociation.canalblog.com/ (liste Ville de Marseille) Animaux / Services · chevaux maltraités, abandonnés, retraités — refuge (liste Ville de Marseille)",0,repertoire_national_2026
+,,Refuge SPA d'Aix-en-Provence — « Des Chiens en Liberté »,Aix-en-Provence,13290,13,43.488,5.388,"http://refugestam.free.fr/frame.php Animaux / Services · refuge, adoption (Annexe 1 SPA)",0,repertoire_national_2026
+,,Rescue Labradors (Salon-de-Provence),Salon-de-Provence,13300,13,43.651,5.096,"http://www.rescuelabrador.1fr1.net/ (liste Ville de Marseille) Animaux / Services · labradors — sauvetage, familles d'accueil, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,SOS Lévriers,Aix-en-Provence,13100,13,43.525,5.442,"http://www.soslevriers.org/ (liste Ville de Marseille) Animaux / Services · lévriers — sauvetage, familles d'accueil, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,SPA de Salon-de-Provence,Salon-de-Provence,13300,13,43.656,5.101,"http://www.spa-salon-de-provence.fr/ (liste Ville de Marseille) Animaux / Services · refuge, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,SPA des Baux-de-Provence et du pays d'Arles,Les Baux-de-Provence,13520,13,,,https://www.spa-desbauxdeprovence.com/ (liste Ville de Marseille),0,repertoire_national_2026
+,,SPA Marseille Provence,Marseille,13011,13,43.290,5.484,"http://www.spa-marseille.com/ (liste Ville de Marseille) Animaux / Services · refuge et adoption (chiens, chats) — n.a. précisé dans la source (liste Ville de Marseille)",0,repertoire_national_2026
+,,Un Chien Une Famille (Salon-de-Provence),Salon-de-Provence,13300,13,43.651,5.101,"http://unchienunefamille.wifeo.com/ (liste Ville de Marseille) Animaux / Services · chiens — familles d'accueil, adoption (liste Ville de Marseille)",0,repertoire_national_2026
+,,Ecole du chat de Caen,CAEN,14000,14,49.182,-0.375,https://www.compagniedeschatssansmaitre.fr/,0,repertoire_national_2026
+,,Groupe Ornithologique Normand (GONm),Caen,14000,14,49.175,-0.340,https://gonm.org,0,repertoire_national_2026
+,,Le Mallouestan,Souleuvre En Bocage,14350,14,49.009,-0.848,https://www.mallouestan.org/,0,repertoire_national_2026
+,,"Refuge des Orphelins de l'Association Stéphane LAMART ""Pour la défense des droits",Aunay-sur-odon,14260,14,48.999,-0.618,https://www.associationstephanelamart.com/,0,repertoire_national_2026
+,,Refuge SPA de Cabourg,Cabourg,14390,14,49.283,-0.116,http://www.spa-cabourg.org/,0,repertoire_national_2026
+,,SOS Chiens et Chats 14160,Dozulé,14430,14,49.232,-0.042,https://www.soschiensetchats14160.fr/contact/contact.html,0,repertoire_national_2026
+,,SPA de Basse-Normandie - Refuge de Verson,Verson,14790,14,49.171,-0.481,http://www.spa-basse-normandie.org/,0,repertoire_national_2026
+,,L'Ecole du Chat Maursois,Maurs,15600,15,44.710,2.202,https://www.facebook.com/L%C3%A9cole-du-Chat-maursois-680460875409585/,0,repertoire_national_2026
+,,Refuge Bienvenue,Riom Es Montagne,15400,15,45.318,2.640,https://www.refuge-bienvenue.fr/,0,repertoire_national_2026
+,,REFUGE DE L'ASCN,CEZENS,15230,15,44.993,2.836,http://ascn.over-blog.com/,0,repertoire_national_2026
+,,Sanctuaire animalier la prairie des animaux,QUÉZAC,15600,15,44.758,2.185,https://www.laprairiedesanimaux.fr/,0,repertoire_national_2026
+,,SPA du Cantal - Refuge du Montal,Arpajon sur Cere,15130,15,44.904,2.487,https://www.spacantal.com/,0,repertoire_national_2026
+,,Les Chiens de l'Espoir,Brie-sous-Chalais,16210,16,,,https://chiensdelespoir.com/ (Les Chiens de l'Espoir),0,repertoire_national_2026
+,,Refuge de l'Angoumois,Mornac,16600,16,45.684,0.290,https://refugedelangoumois.fr,0,repertoire_national_2026
+,,SPA de Cognac et sa région,Ars,16130,16,45.628,-0.396,https://spa-de-cognac.jimdofree.com/ (SPA de Cognac),0,repertoire_national_2026
+,,SPA des Chats de Cognac — Refuge de la Coalition Féline,Cognac,16100,16,45.687,-0.353,http://refugedelacoalitionfeline.e-monsite.com/ (Les-chats.org — Coalition Féline),0,repertoire_national_2026
+,,APAC — Association de Protection des Ânes et des Chevaux (Oléron),Le Château-d'Oléron,17480,17,,,https://apac17.com (Annuaire des associations du Château-d'Oléron (PDF)),0,repertoire_national_2026
+,,ASPAC — Refuge de Châtelaillon-Plage,Châtelaillon-Plage,17340,17,46.071,-1.080,https://www.aspac-chatelaillon.fr/ (ASPAC),0,repertoire_national_2026
+,,École du Chat Libre de Saintes,Saintes,17100,17,45.750,-0.610,http://www.edclsaintes.fr/ (Le Mung — associations),0,repertoire_national_2026
+,,LPO France — siège et centre de sauvegarde de la faune sauvage (Rochefort),Rochefort,17305,17,,,https://www.lpo.fr (Ville de Rochefort — LPO),0,repertoire_national_2026
+,,Refuge Oléronais,,,17,,,https://refuge-oleronais.e-monsite.com/,0,repertoire_national_2026
+,,Refuge SPA de La Rochelle et ses environs,Lagord,17140,17,46.184,-1.137,https://www.spa-lagord.fr/ (SPA Lagord),0,repertoire_national_2026
+,,SPA de Saintes — Refuge du Bois Rulaud,Saintes,17100,17,45.715,-0.694,https://www.spadesaintes.fr/ (SPA de Saintes),0,repertoire_national_2026
+,,Les Moustaches du Berry,Vierzon,18100,18,47.224,2.071,https://www.facebook.com/lesmoustachesduberry/,0,repertoire_national_2026
+,,Refuge des Aubris — Fondation 30 Millions d'Amis,Bannegon,18210,18,46.798,2.721,https://www.30millionsdamis.fr/refuges/,0,repertoire_national_2026
+,,Refuge municipal Vierzon,Vierzon,18100,18,47.230,2.097,"http://www.ville-vierzon.fr/Refuge-canin,142",0,repertoire_national_2026
+,,Société Bérichonne de Protection des Animaux - SBPA,Marmagne,18500,18,47.093,2.311,https://sbpa18.com/,0,repertoire_national_2026
+,,SPA du Cher - Refuge de Bourges,Bourges,18000,18,47.117,2.428,https://sites.google.com/site/spaducher/,0,repertoire_national_2026
+,,SPA de Brive-la-Gaillarde,Brive-la-Gaillarde,19100,19,45.134,1.478,https://spa-brive19.fr/ (SPA Brive 19),0,repertoire_national_2026
+,,Défense du Chat Libre Dijonnais,Dijon,21000,21,47.315,5.032,https://chatlibredijonnais.com/,0,repertoire_national_2026
+,,Nid d'Accueil,Cussey les Forges,21580,21,47.629,5.065,https://www.facebook.com/groups/350819568393801/,0,repertoire_national_2026
+,,SPA - Refuge des Cailloux,Dijon,21000,21,47.303,5.071,https://www.spadescailloux.fr/,0,repertoire_national_2026
+,,SPA les Amis des Bêtes - Refuge de Jouvence,Messigny,21380,21,47.411,4.994,https://www.spa-messigny.fr/,0,repertoire_national_2026
+,,ADPK - Association Des P'tits Korrigans,La Chapelle blanche,22350,22,48.278,-2.130,https://petitskorrigans.com/,0,repertoire_national_2026
+,,APAA - Association Protectrice des Animaux Abandonnés,Trégrom,22420,22,48.588,-3.415,http://www.apaa.asso.fr,0,repertoire_national_2026
+,,Le Moulin d'Élina,Plœuc-L'Hermitage,22150,22,48.346,-2.764,https://www.lemoulindelina.fr/,0,repertoire_national_2026
+,,Le Repère Des Oubliés,Yffiniac,22120,22,48.484,-2.668,https://www.lereperedesoublies.com/,0,repertoire_national_2026
+,,Lovebest,Laurenan,22230,22,48.203,-2.550,https://www.facebook.com/asso.lovebest/?ref=pages_you_manage,0,repertoire_national_2026
+,,Patounes En Folies,Plourhan,22410,22,48.630,-2.885,https://patounesenfolies.wixsite.com/accueil,0,repertoire_national_2026
+,,SPA des côtes d'armor Refuge du leydour,Pommerit-Jaudy,22450,22,48.715,-3.238,https://www.spapommeritjaudy.fr/,0,repertoire_national_2026
+,,SPA du Penthièvre et du Mené,Brehand,22510,22,48.384,-2.575,https://www.refuge-spa-penthievre-mene.fr/,0,repertoire_national_2026
+,,The Green Valley Brittany,Callac,22160,22,48.405,-3.423,https://www.thegreenvalleybrittany.org/,0,repertoire_national_2026
+,,L'École du Chat de la Creuse (Guéret),Guéret,23000,23,46.169,1.871,https://ecoleduchatdelacreuse.weebly.com/ (École du Chat de la Creuse),0,repertoire_national_2026
+,,Moustachat (Lépaud),Lépaud,23170,23,46.238,2.388,https://www.moustachat.com/ (Moustachat),0,repertoire_national_2026
+,,Pet's Rescue France / SOS Animaux 23 (Aubusson),Aubusson,23200,23,45.955,2.166,https://sos-animaux-23.fr (SOS Animaux 23 — mentions légales),0,repertoire_national_2026
+,,SPA de la Creuse — Refuge du Clocher,Saint-Sulpice-le-Guérétois,23000,23,46.173,1.845,http://www.spa-creuse.com/ (SPA Creuse),0,repertoire_national_2026
+,,HeeHaws Donkey Sanctuary,,,24,,,https://heehaws.fr/ (HeeHaws),0,repertoire_national_2026
+,,Le Refuge des Oubliés (équidés),Montcaret,24230,24,,,https://www.lerefugedesoublies.com/ (Le Refuge des Oubliés — l'association),0,repertoire_national_2026
+,,SOS Chats Libres (Périgueux),Périgueux,24000,24,45.182,0.721,https://www.soschatslibres.fr/ (SOS Chats Libres),0,repertoire_national_2026
+,,SPA de Bergerac,Bergerac,24100,24,44.853,0.514,http://www.spa24bergerac.org (SPA 24 Bergerac),0,repertoire_national_2026
+,,SPA de Périgueux en Dordogne,Marsac-sur-l'Isle,24430,24,45.188,0.671,https://spa-perigueux.org (SPA Périgueux — contact),0,repertoire_national_2026
+,,Twilight — La Maison de retraite pour les chiens,Saint-Paul-la-Roche,24800,24,45.510,1.000,http://www.twilightchiens.com/ (La Gazette — Twilight),0,repertoire_national_2026
+,,Nos Amis les Chats du Pays de Montbéliard,Bethoncourt,25200,25,47.525,6.796,https://www.nosamisleschats.fr/,0,repertoire_national_2026
+,,Rongeurs & Cie,Pontarlier,25300,25,46.906,6.348,https://spa-pontarlier.com/,0,repertoire_national_2026
+,,SPA de Besançon et de Franche Comté,Deluz,25960,25,47.296,6.197,https://www.facebook.com/spabesac/,0,repertoire_national_2026
+,,SPA de Pontarlier,Pontarlier,25300,25,46.898,6.334,https://spa-pontarlier.com/,0,repertoire_national_2026
+,,"Un rêve, un Cheval, une Famille",Frambouhans,25140,25,47.190,6.785,https://www.facebook.com/Un-r%C3%AAve-Un-cheval-Une-famille-le-cuch%C3%A9--618946914902117/,0,repertoire_national_2026
+,,ASPA Valence - Refuge Saint Roch,Valence,26000,26,44.903,4.865,https://www.facebook.com/aspavalencerefugestroch/,0,repertoire_national_2026
+,,Equani,Saint Agnan En Vercors,26420,26,44.958,5.423,https://www.facebook.com/equani.asso/,0,repertoire_national_2026
+,,L'école du Chat de Valence,Valence,26000,26,44.936,4.919,https://www.ecole-du-chat-valence.fr/,0,repertoire_national_2026
+,,Quatre pattes sans toit,Solérieux,26130,26,44.365,4.818,http://www.4pattessanstoit.wordpress.com,0,repertoire_national_2026
+,,Refuge - Fourrière de Pierrelatte,Pierrelatte,26700,26,44.377,4.708,https://www.facebook.com/Fourriere.Refuge.de.Pierrelatte,0,repertoire_national_2026
+,,Refuge des Bérauds,Romans sur Isère,26100,26,45.047,5.096,http://refuge-berauds.kazeo.com,0,repertoire_national_2026
+,,APSANA - association pour la promotion de la santé animale,Heuqueville,27700,27,49.287,1.338,http://www.apsana.info,0,repertoire_national_2026
+,,ASCA (Association pour la Stérilisation des Chats Andelysiens),Les Andelys,27700,27,49.245,1.405,https://m.facebook.com/ASCALesAndelys,0,repertoire_national_2026
+,,Boule de poils,Louvriers,27406,27,,,https://bouledepoils027.fr,0,repertoire_national_2026
+,,Handi'cats,Beaumont le Roger,27170,27,49.087,0.784,https://www.handicats.fr,0,repertoire_national_2026
+,,La Grange des Petits NAC,Marcilly-Sur-Eure,27810,27,48.825,1.347,http://lagrangedespetitsnac.e-monsite.com/ et http://www.lagrangeauxlapins.fr/,0,repertoire_national_2026
+,,Ligue pour la Protection des Oiseaux (LPO NORMANDIE),Val-de-Reuil,27100,27,49.241,1.229,https://normandie.lpo.fr,0,repertoire_national_2026
+,,SOS TERRE NEUVE France - ( Nous ne sommes pas un refuge ),Bérengeville-la-Campagne,27110,27,49.114,1.067,https://sites.google.com/view/fidji-channel-sosterreneuve/accueil,0,repertoire_national_2026
+,,Fourrière Départementale Eurélienne,Les Etilleux,28330,28,48.248,0.812,https://www.facebook.com/Fourri%C3%A8re-D%C3%A9partementale-Eurelienne-290386368493168/,0,repertoire_national_2026
+,,L'Ecole du Chat,Saint Piat,28130,28,48.566,1.585,https://ecoleduchat.asso.fr,0,repertoire_national_2026
+,,La Tanière — Zoo-refuge,Nogent-le-Phaye,28630,28,48.450,1.548,https://lataniere-refuge.fr/,0,repertoire_national_2026
+,,Refuge les K de l'Espoir,,,28,,,https://www.facebook.com/Refuge-les-K-de-lEspoir-1771274626418496/,0,repertoire_national_2026
+,,Sos vieux chiens,Crucey villages,28270,28,48.690,1.122,http://www.sosvieuxchiens.fr,0,repertoire_national_2026
+,,SPA Chartres - Refuge les Acacias,Mainvilliers,28303,28,,,https://spa-chartres.com/,0,repertoire_national_2026
+,,SPAD Châteaudun et du pays Dunois,Châteaudun,28200,28,48.088,1.337,https://www.facebook.com/SPADunoise/,0,repertoire_national_2026
+,,Breizh de NAC,Quimper,29000,29,47.999,-4.093,https://linktr.ee/breizhdenac?fbclid=IwAR3hV-CVWOsFkey4tCk03LK4JeIOQ1rycxfiYPCFu1AB5HXhaS9ctFkp780,0,repertoire_national_2026
+,,Le Rêve d'Olakai,La Martyre,29800,29,48.458,-4.178,https://lereve.over-blog.com/,0,repertoire_national_2026
+,,Les chats du coeur brestois,,,29,,,https://chats-du-coeur-brestois.jimdoweb.com/,0,repertoire_national_2026
+,,Refuge Animalier du Pays de Landerneau (RAPL),Landerneau,29800,29,48.446,-4.263,https://www.landerneau.bzh/contacts/refuge-animalier-du-pays-de-landerneau/,0,repertoire_national_2026
+,,Refuge SPA de Crozon,CROZON,29160,29,48.251,-4.445,https://www.la-spa.fr/crozon,0,repertoire_national_2026
+,,SPA de Cornouaille,CONCARNEAU,29900,29,47.934,-3.903,https://spadecornouaille.fr/,0,repertoire_national_2026
+,,Les Chats Libres de Nîmes,Rodilhan,30230,30,43.829,4.431,"http://www.chatslibres.com/ Animaux / Services · chats libres — pas d'installation, trappage-stérilisation, familles d'accueil",0,repertoire_national_2026
+,,Refuge Garde Animalière Beaucairoise,Beaucaire,30300,30,43.801,4.644,http://www.refuge-beaucaire.fr/,0,repertoire_national_2026
+,,ATPA — Association Toulousaine pour la Protection des Animaux (Refuge SPA de,Toulouse,31200,31,43.634,1.419,http://www.spa-toulouse-refuge.com,0,repertoire_national_2026
+,,Les Sabots de Plagnole (équidés),Plagnole,31370,31,43.413,1.055,http://sabots-de-plagnole.asso-web.com/,0,repertoire_national_2026
+,,Refuge de l'École du Chat Libre de Toulouse,Toulouse,31500,31,43.614,1.461,"http://www.le-chat-libre.com/ Animaux / Services · chats — refuge, trappage-stérilisation, adoption",0,repertoire_national_2026
+,,Equitable-Corse (Calvi) — équidés,Calvi,20260,32,42.549,8.755,http://www.equitable-corse.com Animaux / Services · chevaux — pas de refuge ; recherche de propriétaires de confiance ou de familles d'accueil pour les équidés en danger,0,repertoire_national_2026
+,,Hope NAC (Castelnau-d'Arbieu),Castelnau-d'Arbieu,32500,32,43.883,0.705,http://www.hopenac.fr/,0,repertoire_national_2026
+,,Les Chats de l'Île (Ajaccio),Ajaccio,20186,32,,,"http://leschatsdelile.fr/site/ Animaux / Services · chats — trappage-stérilisation, familles d'accueil, adoption",0,repertoire_national_2026
+,,Les Chats du Maquis (Appietto),Appietto,20167,32,,,"http://leschatsdumaquis.eklablog.net/ Animaux / Services · chats — aucune installation, familles d'accueil Haute-Corse (2B) · 10 structures",0,repertoire_national_2026
+,,Refuge Animaux de Bastia — Association « Chats et Chiens sans Toi(t) »,,,32,,,"http://www.refuge-animaux-bastia.com/ Animaux / Services · chiens, chats et autres — refuge, adoption",0,repertoire_national_2026
+,,Refuge de Caldaniccia — SCDA (Sarrola-Carcopino),Sarrola-Carcopino,20167,32,42.023,8.839,"http://ballearte.wixsite.com/refugecaldaniccia Animaux / Services · chiens — refuge, accueil de chiens abandonnés, adoption",0,repertoire_national_2026
+,,SOS Chats Sans Frontières (Samatan),Samatan,32130,32,43.493,0.930,"http://soschatssansfrontieres.e-monsite.com/ Animaux / Services · chats — pas d'installation, familles d'accueil",0,repertoire_national_2026
+,,APSDA — Association Pour la Sauvegarde Des Animaux,La Teste-de-Buch,33260,33,44.587,-1.137,https://www.apsda.fr/ (APSDA),0,repertoire_national_2026
+,,"Association « Vénus » (Bordeaux, réseau de familles d'accueil)",Bordeaux,33000,33,44.853,-0.583,http://www.associationvenus.fr/ (HelloAsso — Association Vénus),0,repertoire_national_2026
+,,Chenil du Libournais (SIVU),Saint-Sauveur-de-Puynormand,33660,33,44.989,-0.052,https://www.chenildulibournais.net/ (Chenil du Libournais),0,repertoire_national_2026
+,,Cheval Espoir 33,Chamadelle,33230,33,45.087,-0.082,http://cheval-espoir33.wifeo.com/ (JPA — Cheval Espoir 33),0,repertoire_national_2026
+,,École du Chat Libre de Bordeaux,Talence,33400,33,44.797,-0.596,http://www.ecole-du-chat-bordeaux.com (Les-chats.org — EDC Libre de Bordeaux),0,repertoire_national_2026
+,,Les Andernochats,,,33,,,https://lesandernochats.com/ (Les Andernochats),0,repertoire_national_2026
+,,SPA de Bordeaux et du Sud-Ouest,Mérignac,33700,33,44.813,-0.718,https://spa33.fr/ (SPA33 — mentions légales),0,repertoire_national_2026
+,,Refuge de l'Arche du Cœur (Puissalicon),Puissalicon,34480,34,43.459,3.235,"http://archeducoeur.e-monsite.com/ Animaux / Services · chiens et chats abandonnés — refuge, visites, adoption ; reconnue d'utilité publique",0,repertoire_national_2026
+,,Refuge de l'Association Perle (Brissac),Brissac,34190,34,43.870,3.735,http://assoperle.canalblog.com/,0,repertoire_national_2026
+,,Refuge La Lumière des Chevaux (Saint-Vincent-d'Olargues),Saint-Vincent-d'Olargues,34390,34,43.557,2.862,http://www.lalumieredeschevaux.com/,0,repertoire_national_2026
+,,SPA de Béziers,Béziers,34500,34,43.369,3.217,http://spa.beziers.free.fr/,0,repertoire_national_2026
+,,SPA de Mèze et environs — Refuge félin de Cournonterral,Cournonterral,34660,34,43.533,3.739,http://www.spa-cournonterral.com/,0,repertoire_national_2026
+,,Bêtes de Scène,Rennes,35091,35,,,http://www.betesdescene.net/,0,repertoire_national_2026
+,,REFUGE LA VERDIERE - SAINTE MARIE DE REDON,Sainte Marie de Redon,35600,35,47.650,-2.091,http://redon.spa.asso.fr,0,repertoire_national_2026
+,,Refuge LADB Fougères,Romagné,35133,35,48.349,-1.256,https://refugeladb-fougeres.fr/,0,repertoire_national_2026
+,,Refuge SPA de Rennes,Rennes,35000,35,48.110,-1.734,https://www.la-spa.fr/rennes,0,repertoire_national_2026
+,,Refuge SPA de Vitré – Le Bois Pinson,VITRÉ,35500,35,48.113,-1.184,https://www.la-spa.fr/vitre,0,repertoire_national_2026
+,,Sanctuaire animalier Jimmy et Servane,Langon,35660,35,47.740,-1.848,https://facebook.com/p/Sanctuaire-Animalier-Jimmy-et-Servane-100068655865252,0,repertoire_national_2026
+,,SPA d'Armor,Montauban de Bretagne,35360,35,48.196,-2.056,https://www.spadarmor.fr/,0,repertoire_national_2026
+,,SPA du Pays de Saint-Malo,Saint-Malo,35400,35,48.616,-1.959,https://saintmalo-spa.fr,0,repertoire_national_2026
+,,Collectif Animal 36,Neuvy-Pailloux,36100,36,46.890,1.853,https://www.collectifanimal36.fr/,0,repertoire_national_2026
+,,Ecole du Chat Libre de l'Indre,Heugnes,36180,36,47.017,1.396,https://www.facebook.com/%C3%89cole-du-Chat-Libre-de-lIndre-332810604274558/,0,repertoire_national_2026
+,,Les Ecuries du Dernier Recours,Palluau sur Indre,36500,36,46.933,1.286,https://www.facebook.com/leddr/,0,repertoire_national_2026
+,,Refuge Chev-Ane,Sainte Fauste,36100,36,46.838,1.863,https://www.facebook.com/chev.ane.association/,0,repertoire_national_2026
+,,Des Chats et Des Hommes,Joué Les Tours,37300,37,47.352,0.661,http://deschatsetdeshommes.jimdo.com/,0,repertoire_national_2026
+,,Félin pour l'Autre,Joué les Tours,37302,37,,,http://www.felinpourlautre.com/,0,repertoire_national_2026
+,,Gîte Refuge Animal SPA 37,Neuillé le Lierre,37380,37,47.510,0.909,https://www.facebook.com/SPA37-Refuge-Animal-Neuill%C3%A9-le-Lierre-521420624606647/,0,repertoire_national_2026
+,,L'As'Os,Luzillé,37150,37,47.262,1.056,https://www.facebook.com/groups/596856263685423/,0,repertoire_national_2026
+,,Le Chat Provincial,Saint Pierre des Corps,37703,37,,,https://www.lechatprovincial37lerefuge.com/,0,repertoire_national_2026
+,,SPA - Refuge de Luynes,Luynes,37230,37,47.423,0.555,https://www.la-spa.fr/etablissement/refuge-spa-de-luynes-tours/,0,repertoire_national_2026
+,,Cheval Espoir 38,Meyrieux les étangs,38440,38,45.513,5.192,https://cheval-espoir-38.fr/,0,repertoire_national_2026
+,,Dispensaire SPA de Grenoble (La SPA),Grenoble,38000,38,45.197,5.719,https://www.la-spa.fr/,0,repertoire_national_2026
+,,Ecole du Chat Libre de Grenoble et Agglo,Grenoble,38100,38,45.175,5.716,https://www.ecoleduchatlibre-grenoble.fr/,0,repertoire_national_2026
+,,L'arbre à Rats,Renage,38140,38,45.332,5.495,https://arbre-a-rats.fr/,0,repertoire_national_2026
+,,Le Tichodrome — centre de sauvegarde de la faune sauvage en Isère,,,38,,,https://www.le-tichodrome.fr/,0,repertoire_national_2026
+,,Refuge Apagi,Le Versoud,38420,38,45.224,5.852,https://www.apagi.fr,0,repertoire_national_2026
+,,SPA du Dauphiné,Saint-Martin-d'Uriage,38410,38,45.148,5.837,https://www.spa-du-dauphine.fr/,0,repertoire_national_2026
+,,APA de Morez,Morez,39400,39,46.531,6.022,https://www.facebook.com/Morezspa/,0,repertoire_national_2026
+,,Centre Athénas — SOS Faune Sauvage Bourgogne-Franche-Comté,L'Étoile,39570,39,46.719,5.541,https://www.athenas.fr/,0,repertoire_national_2026
+,,Ecole du Chat d'Arbois,Arbois,39600,39,46.903,5.772,https://fr-fr.facebook.com/refugedelarbois/,0,repertoire_national_2026
+,,L'Eden Valley : ô secours des Nordiques,Recanoz,39230,39,46.805,5.497,https://www.facebook.com/endenvalley/,0,repertoire_national_2026
+,,SPA de Dole et sa Région - Refuge des Violettes,Biarne,39290,39,47.145,5.456,https://spadole.fr/,0,repertoire_national_2026
+,,SPA de Lons le Saunier,Lons le Saunier,39000,39,46.673,5.554,https://www.facebook.com/MaisonSPALonsLeSaunier/,0,repertoire_national_2026
+,,Association Les Chats Loupés (40),,,40,,,https://chatsloupes40.wordpress.com/ (Les Chats Loupés),0,repertoire_national_2026
+,,SPA Côte Sud-Ouest — chenil de Capbreton,Capbreton,40130,40,43.633,-1.430,https://www.spa-cotesudouest.com/ (SPA Côte Sud-Ouest),0,repertoire_national_2026
+,,SPA Dax et Région,Saint-Paul-lès-Dax,40990,40,43.758,-1.058,https://www.spa-dax.com/ (SPA Dax et Région),0,repertoire_national_2026
+,,Centre de Soins Beauval Nature — Françoise Delord pour la faune locale,Saint-Aignan-sur-Cher,41110,41,47.283,1.352,https://centredesoins.beauvalnature.org/,0,repertoire_national_2026
+,,Chats Libres en Loir et Cher,Cormeray,41120,41,47.494,1.405,https://www.facebook.com/AssociationChatsLibres/,0,repertoire_national_2026
+,,Ecole du Chat de Blois,Blois,41000,41,47.598,1.308,https://www.association-ecole-du-chat-blois.fr/,0,repertoire_national_2026
+,,Refuge Animalier de Sologne,Salbris,41300,41,47.453,2.038,https://refugeanimalierdesologne.fr/,0,repertoire_national_2026
+,,SPA - Refuge de Morée,Morée,41160,41,47.911,1.278,https://www.facebook.com/moree.laspa.fr/,0,repertoire_national_2026
+,,SPA - Refuge de Sassay,Sassay,41700,41,47.386,1.400,https://refuge-de-sassay.fr/,0,repertoire_national_2026
+,,ADA - Association Défense Animaux Saint Chamond,Saint Chamond,42400,42,,,https://www.adasaintchamond.com/,0,repertoire_national_2026
+,,La Compagnie des Chats,Saint-Etienne,42100,42,45.432,4.392,http://lacompagniedeschats.fr/,0,repertoire_national_2026
+,,Lou Chi & Co - Le Refuge,Périgneux,42380,42,45.442,4.154,https://www.facebook.com/asso.louchietcompagnie/,0,repertoire_national_2026
+,,Refuge Quat'Pattes,Panissières,42360,42,45.807,4.345,http://www.zoonat.fr/,0,repertoire_national_2026
+,,SPA du Roannais,Roanne,42300,42,46.051,4.102,https://www.spaduroannais.fr/,0,repertoire_national_2026
+,,SPA Saint-Etienne Loire,Saint-Etienne,42100,42,45.427,4.375,https://www.spa42.fr,0,repertoire_national_2026
+,,ARPA CHATS,BEAUZAC,43590,43,45.271,4.113,https://sites.google.com/view/arpa-chats-43,0,repertoire_national_2026
+,,Le Jardin des Chats,Saint Christophe Sur Dolaison,43370,43,44.995,3.822,https://www.facebook.com/lejardindeschats/,0,repertoire_national_2026
+,,Refuge Saint Léger,Sainte-Sigolène,43600,43,45.213,4.226,https://www.facebook.com/cabanette09/,0,repertoire_national_2026
+,,Refuge Saint-Pal,Saint Pal de Mons,43620,43,45.229,4.303,https://www.facebook.com/Refuge-Saint-Pal-adoptions-107865331058645,0,repertoire_national_2026
+,,SPA Haute-Loire,Polignac,43000,43,,,https://www.spahauteloire.fr/,0,repertoire_national_2026
+,,SPA Refuge de Brioude,Brioude,43100,43,45.297,3.385,https://refugebrioude.wixsite.com/refuge-spa,0,repertoire_national_2026
+,,1000 Moustaches,La Chevroliere,44118,44,47.090,-1.606,https://www.1000moustaches.fr/,0,repertoire_national_2026
+,,Anim'toit,Prinquiau,44260,44,47.390,-2.006,http://www.animtoit.fr/,0,repertoire_national_2026
+,,Animalium,Gorges,44190,44,47.100,-1.305,https://www.refugeanimalium.fr/,0,repertoire_national_2026
+,,Centre vétérinaire de la Faune Sauvage ONIRIS,Nantes,44300,44,47.291,-1.524,https://chuv.oniris-nantes.fr/faune-sauvage/colonne-2/clinique-de-la-faune-sauvage/,0,repertoire_national_2026
+,,Chiens Chats et Cie,Nantes,44100,44,47.213,-1.582,http://www.association-chiens-chats-et-compagnie.fr/,0,repertoire_national_2026
+,,L'arche des chats 44,St André des Eaux,44117,44,,,https://larchedeschats44.wixsite.com/larchedeschats44,0,repertoire_national_2026
+,,Refuge SPA de Bouguenais – Nantes,Bouguenais,44340,44,47.162,-1.580,https://www.la-spa.fr/etablissement/refuge-de-bouguenais-nantes/,0,repertoire_national_2026
+,,SPA de Loire Atlantique,Carquefou,44470,44,47.313,-1.443,https://spa-de-loire-atlantique.fr/,0,repertoire_national_2026
+,,Dispensaire SPA d'Orléans (La SPA),Orléans,45000,45,47.913,1.921,https://www.la-spa.fr/,0,repertoire_national_2026
+,,Happy Days,Vannes sur Cosson,45510,45,47.726,2.212,https://www.facebook.com/happydays.association/,0,repertoire_national_2026
+,,Les Amis des Chats du Loiret,Saint-Lye-la-Forêt,45170,45,48.040,1.936,https://www.lesamisdeschatsduloiret.com/saran/,0,repertoire_national_2026
+,,SPA - Refuge de Chilleurs aux bois,Chilleurs aux Bois,45170,45,48.071,2.060,https://www.facebook.com/laspachilleurs/,0,repertoire_national_2026
+,,SPA du Centre - Refuge d'Orléans,Orléans,45100,45,47.865,1.922,https://www.spa-du-centre.com/,0,repertoire_national_2026
+,,SPA du Giennois,Gien,45500,45,47.680,2.655,https://www.spadugiennois45.org/,0,repertoire_national_2026
+,,Taiga,Saint-Maurice-sur-Aveyron,45230,45,47.851,2.953,https://agir-pourlesanimaux.com,0,repertoire_national_2026
+,,Association du Refuge Animalier de Brax,Brax,47310,47,44.199,0.573,https://www.refugeanimalierdebrax47.com/,0,repertoire_national_2026
+,,L'Auberge des Quatre Pattes,,,47,,,https://auberge4pattes.org/ (Auberge des 4 Pattes),0,repertoire_national_2026
+,,Les Chevaux de l'Eden (équidés),Marguerittes,30320,47,43.856,4.450,https://les-chevaux-de-l-eden.webnode.fr/ (Les Chevaux de l'Eden),0,repertoire_national_2026
+,,"Refuge ARPA (Boé, agglomération d'Agen)",,,47,,,https://arpa-animaux.com/ (ARPA Animaux),0,repertoire_national_2026
+,,SPA du 47 — Refuge AMDA de Caubeyres,,,47,,,https://spa47.fr/ (SPA du 47),0,repertoire_national_2026
+,,Au Pré de mon Arche (La Chaze-de-Peyre),La Chaze-de-Peyre,48130,48,44.710,3.241,http://www.aupredemonarche.fr/ et blog de l'association,0,repertoire_national_2026
+,,Antenne relais de l’école vétérinaire de Nantes LPO ANJOU,ANGERS,49000,49,47.472,-0.589,https://lpo-anjou.org/sos-faune-en-detresse/,0,repertoire_national_2026
+,,Chats Angevins Sans Famille,Longuenée en Anjou,49770,49,47.565,-0.678,https://chatsangevinssansfamille.webnode.fr/,0,repertoire_national_2026
+,,Refuge ASPA,Saint-Hilaire-Saint-Florent,49400,49,47.261,-0.115,https://refuge-animaux-saumur-doue.over-blog.com/,0,repertoire_national_2026
+,,Refuge canin Un coeur sans Toit,Doué-en-Anjou,49700,49,47.193,-0.250,https://www.uncoeursanstoit.fr/,0,repertoire_national_2026
+,,Refuge SPA de l'Espérance - Cholet,Cholet,49300,49,47.062,-0.882,https://www.la-spa.fr/etablissement/refuge-spa-de-cholet-de-lesperance/,0,repertoire_national_2026
+,,Une Patte Dans la Main,ANGERS,49100,49,47.469,-0.558,https://www.updm49.fr/,0,repertoire_national_2026
+,,Birdy Birds,Benoitville,50340,50,49.517,-1.787,https://www.birdybirds.fr/,0,repertoire_national_2026
+,,L’Arche de Léo,Saint-Pierre-Langers,50530,50,48.786,-1.522,https://www.larchedeleo.com/,0,repertoire_national_2026
+,,Les Petites Patounes Normandes,Ozeville,50310,50,49.508,-1.336,https://lespetitespatounes.wixsite.com/monsite,0,repertoire_national_2026
+,,REFUGE DU COTENTIN,Tollevast,50470,50,49.581,-1.587,https://la-spa.fr/cherbourg,0,repertoire_national_2026
+,,ACPA - Refuge Charlotte Even,Fagnières,51510,51,48.960,4.314,https://www.facebook.com/refugeacpafagnieres/,0,repertoire_national_2026
+,,AIMAA - Refuge d'Epernay,Epernay,51200,51,49.028,3.961,https://www.refuge-epernay.com/,0,repertoire_national_2026
+,,L'Ecole du Chat de Reims,Ormes,51370,51,49.239,3.954,https://www.ecoleduchatdereims.fr/,0,repertoire_national_2026
+,,Les Amis des Bêtes - Refuge de Reims,Ormes,51370,51,49.239,3.954,https://lesamisdesbetes.e-monsite.com/,0,repertoire_national_2026
+,,Les sourires retrouvés des petits rongeurs,Prosnes,51400,51,49.193,4.293,https://www.les-sourires-retrouves-des-petits-rongeurs.org/,0,repertoire_national_2026
+,,Refuge de la Haute-Borne,Vitry Le François,51304,51,,,https://www.facebook.com/refugehauteborne/,0,repertoire_national_2026
+,,Le Relais des Animaux,Buxières-Lès-Villiers,52000,52,48.109,5.037,https://lerelaisdesanimaux.fr/,0,repertoire_national_2026
+,,Les 4 Pattes au Pays des 4 Lacs,Langres,52200,52,47.853,5.330,https://www.facebook.com/les4pattesaupaysdes4lacs/,0,repertoire_national_2026
+801213604,W521002756,LES CHATS LIBRES DE CHAUMONT,Chaumont,52000,52,48.081,5.125,https://www.facebook.com/Les-Chats-Libres-de-Chaumont-1601160356769683/,1,annuaire-entreprises
+,,Refuge Nos Amies les Bêtes,Saint Dizier,52100,52,48.627,4.952,https://www.refugenosamieslesbetes.fr/,0,repertoire_national_2026
+,,Sos Chats des Rues,Lénizeul,52240,52,48.054,5.546,https://www.facebook.com/sylvie.gregoire.9066,0,repertoire_national_2026
+,,Les Amis De Thor,Juvigné,53380,53,48.231,-1.033,https://www.lesamisdethor.fr/,0,repertoire_national_2026
+,,Les Restos du Chat,LAVAL,53000,53,48.064,-0.770,https://lesrestosduchat.org/,0,repertoire_national_2026
+,,Linné,,,53,,,https://association-linne.jimdosite.com/,0,repertoire_national_2026
+,,Refuge de l’arche,SAINT-FORT,53200,53,47.815,-0.699,https://www.refuge-arche.org,0,repertoire_national_2026
+,,ALDPA,Petit-Failly,54260,54,49.440,5.494,https://www.facebook.com/RefugePourAnimauxAldpa54260/,0,repertoire_national_2026
+,,APAV - Association de Protection Animale de Villerupt,Villerupt,54190,54,49.470,5.931,https://apavvillerupt.jimdofree.com/,0,repertoire_national_2026
+,,Centre de Sauvegarde de la Faune Lorraine (CSFL),Valleroy,54910,54,49.207,5.941,https://www.csfl.fr/,0,repertoire_national_2026
+,,Refuge du Mordant,Villey-Saint-Étienne,54200,54,48.691,5.910,https://refugedumordant.fr/,0,repertoire_national_2026
+,,SLPA Lorraine - Refuge Velaine en Haye,Velaine en Haye,54840,54,48.695,6.060,https://www.spa-lorraine.com/le-refuge-de-velaine-en-haye/,0,repertoire_national_2026
+,,Au Duché du Chat Libre,Bar-Le-Duc,55000,55,48.771,5.172,https://www.facebook.com/DUCHE.DU.CHAT.LIBRE/,0,repertoire_national_2026
+,,Le Refuge des Pivoines,Souilly,55220,55,49.029,5.287,https://www.facebook.com/refuge.despivoines/,0,repertoire_national_2026
+,,Les Chats Libres de Revigny,Revigny-sur-Ornain,55800,55,48.829,4.989,https://www.facebook.com/chatslibresrevigny/,0,repertoire_national_2026
+,,Refuge de Cathy,Fains-Les-Sources,55000,55,48.786,5.125,https://www.facebook.com/SPA-Refuge-de-Cathy-55-116782075013199/,0,repertoire_national_2026
+,,SPA - Refuge de l'Etang Bleu,Thierville sur Meuse,55840,55,49.173,5.367,https://www.refuge-etang-bleu.com/,0,repertoire_national_2026
+,,Association Des Rats-Cailles,Lanester,56600,56,47.769,-3.342,https://ratscailles.wordpress.com/,0,repertoire_national_2026
+,,Ecole du chat de Quiberon Refuge de Kernavest,,,56,,,https://www.chat-quiberon.com/,0,repertoire_national_2026
+,,Equidetresse,Saint-Avé,56890,56,47.692,-2.742,https://equi-detresse.jimdofree.com/,0,repertoire_national_2026
+,,Instinct de survie,Pontivy,56300,56,48.066,-2.975,https://assoinstinctdesurvie.wixsite.com/monsite,0,repertoire_national_2026
+,,La SPA - Refuge de Vannes,Vannes,56000,56,47.660,-2.712,http://www.spa-vannes.com/,0,repertoire_national_2026
+,,Ecole du Chat Metz,Metz,57700,57,,,https://www.facebook.com/ecoleduchatmetz,0,repertoire_national_2026
+,,Sauv'Equi,Le Ban Saint-Martin,57050,57,49.126,6.151,https://www.facebook.com/SauvEqui.Officiel/,0,repertoire_national_2026
+,,SPA - Refuge de Thionville,Oeutrange - Thionville,57100,57,49.398,6.122,https://www.facebook.com/LaSpaRefugedeThionville/,0,repertoire_national_2026
+,,SPA De Forbach,Forbach,57600,57,49.196,6.931,http://www.spa-forbach.fr,0,repertoire_national_2026
+,,SPA- Refuge Gerhard Cramer,Arry,57680,57,49.006,6.053,http://spa.arry.free.fr/,0,repertoire_national_2026
+,,Terre des Bêtes Lorraine,Guenange,57310,57,49.299,6.197,https://ktycatartdesign.wixsite.com/terre-des-betes,0,repertoire_national_2026
+,,Domaine des Douages,Chantenay-Saint-Imbert,58240,58,46.728,3.172,https://www.domainedesdouages.com/,0,repertoire_national_2026
+,,Refuge de Beauregard,Saint Eloi,58000,58,46.973,3.222,https://www.refuge-beauregard.fr/,0,repertoire_national_2026
+,,Refuge de Thiernay,La Fermeté,58160,58,46.957,3.342,https://www.refuge-thiernay.com/le-refuge/,0,repertoire_national_2026
+,,Refuge Saint-Jean,Saint Jean aux Amognes,58270,58,47.015,3.335,https://refuge-stjean.fr/,0,repertoire_national_2026
+,,Une Retraite au Poil,Varennes-Vauzelles,58640,58,47.038,3.135,https://www.facebook.com/uneretraiteaupoil/,0,repertoire_national_2026
+,,Action For Pets,Lille,59000,59,50.628,3.066,http://actionforpets.wifeo.com/,0,repertoire_national_2026
+,,Citanimal,Valenciennes,59300,59,50.357,3.521,https://citanimal.wixsite.com/citanimal,0,repertoire_national_2026
+,,Refuge Edile Lacroix,MAUBEUGE,59600,59,50.277,3.996,https://refuge-edilelacroix.fr/,0,repertoire_national_2026
+,,Refuge LPA-NF de Lille,Lille,59000,59,50.616,3.039,https://www.lpa-nf.fr/,0,repertoire_national_2026
+,,Ami'mal,Fouilleuse,60190,60,49.429,2.537,http://www.associationamimal.fr/,0,repertoire_national_2026
+,,L'école du chat de l'Oise,Agnetz,60600,60,49.382,2.392,https://m.facebook.com/Ecoleduchatdeloise/about/,0,repertoire_national_2026
+753352368,W601003425,LES ANGES DE LA PROTECTION ANIMALE,Frocourt,60000,60,49.382,2.084,https://www.facebook.com/LesAngesDeLaProtectionAnimale/,1,annuaire-entreprises
+,,SPA d'Essuilet et de l'Oise,Essuiles,60510,60,49.470,2.301,https://spa-essuilet-oise.sitego.fr/,0,repertoire_national_2026
+,,4 sabots et un fer,Charencey,61190,61,48.635,0.751,http://4sabots.org/,0,repertoire_national_2026
+,,Les Paniers du Coeur,,,61,,,https://www.facebook.com/lpdcoeur?locale=fr_FR,0,repertoire_national_2026
+,,SPA - Grand Refuge,Pervenchères,61360,61,48.432,0.403,http://www.la-spa.fr/grandrefuge,0,repertoire_national_2026
+,,Un espoir pour les sans voix,La Ferté Macé,61600,61,48.589,-0.359,https://unespoirsansvoix.wixsite.com/unespoirsansvoix,0,repertoire_national_2026
+,,CHATS PAR MINOU,Loos-En-Gohelle,62750,62,50.460,2.786,https://www.facebook.com/Chatsparminou,0,repertoire_national_2026
+,,LPA CALAIS,CALAIS,62100,62,50.958,1.914,https://lpa-de-calais.blog4ever.com/blog/articles/bienvenue,0,repertoire_national_2026
+,,N.E.D.D.I. European Donkey Home,Questrecques,62830,62,,,http://www.neddi.org,0,repertoire_national_2026
+,,Refuge de Vermelles Foyer Animalier Vermellois,Vermelles,62980,62,50.490,2.728,https://www.refugedevermelles.fr/contact/,0,repertoire_national_2026
+,,Refuge pour animaux de compagnies,OIGNIES,62590,62,50.461,2.994,https://www.refugepouranimauxdecompagnie.fr,0,repertoire_national_2026
+,,SPA - Dispensaire de Liévin,Liévin,62800,62,50.424,2.778,http://lievin.spa.asso.fr/,0,repertoire_national_2026
+,,SPA Canche Authie - Refuge de Saint-Aubin,Saint-Aubin,62170,62,50.461,1.650,https://www.spa.canche-authie.fr/,0,repertoire_national_2026
+,,Centre de sauvegarde LPO Auvergne,Clermont-Ferrand,63000,63,45.764,3.123,https://auvergne-rhone-alpes.lpo.fr/,0,repertoire_national_2026
+,,Coeur de Rongeurs,Brassac-Les-Mines,63570,63,45.414,3.334,https://www.facebook.com/CDR4363/,0,repertoire_national_2026
+,,Les Crins de Liberté,Neuville,63160,63,45.738,3.455,https://www.lescrinsdeliberte.fr/,0,repertoire_national_2026
+,,Refuge APA de Gerzat,Gerzat,63360,63,45.829,3.133,https://apanimaux63.org/,0,repertoire_national_2026
+,,SOS Animaux le Broc,Le Broc,63500,63,45.484,3.254,https://www.facebook.com/SOSAnimauxleBroc/,0,repertoire_national_2026
+,,ADAP — Association de Défense Animale Pyrénéenne (Pau),Pau,64000,64,43.310,-0.365,http://www.adap64.com/ (JPA — ADAP),0,repertoire_national_2026
+,,Association 9 Vies (Anglet / Biarritz),Biarritz,64200,64,43.473,-1.564,http://association9vies.com/ (Info-association — Biarritz),0,repertoire_national_2026
+,,GAIA — Groupe Associatif pour l'Intérêt des Animaux (Pau),Pau,64000,64,,,https://www.gaia64.fr/ (GAIA 64),0,repertoire_national_2026
+,,Hegalaldia — centre de soins de la faune sauvage,Ustaritz,64480,64,43.402,-1.503,https://www.hegalaldia.org/ (Hegalaldia — contact),0,repertoire_national_2026
+,,Le Resto des Zanimos (Hendaye),Hendaye,64700,64,43.359,-1.770,https://www.lerestodeszanimos.fr/ (Le Resto des Zanimos),0,repertoire_national_2026
+,,Refuge animalier et fourrière intercommunale Txakurrak (SPA de Bayonne),Bayonne,64100,64,43.503,-1.424,https://fourriere-animale-64.fr/ (Fourrière animale 64),0,repertoire_national_2026
+,,APPA Équidés (Escondeaux),Escondeaux,65140,65,43.350,0.132,http://www.appa-equides.org/index.htm,0,repertoire_national_2026
+,,Refuge ASAAP d'Ille-sur-Têt,Ille-sur-Têt,66130,66,42.687,2.598,http://www.asaap-oasis2.com/,0,repertoire_national_2026
+,,Refuge SPA « Le Jardin de la Padrine » de Torreilles,Torreilles,66440,66,42.753,2.991,http://torreilles.spa.asso.fr,0,repertoire_national_2026
+,,Centre de soins de la LPO Alsace (centre de sauvegarde pour la faune sauvage),Rosenwiller,67560,67,48.502,7.437,https://alsace.lpo.fr/,0,repertoire_national_2026
+,,Cheval Espoir,Kintzheim,67600,67,48.255,7.397,https://chevalespoir.forumactif.com/,0,repertoire_national_2026
+,,ERA - Ethique et Respect Animal,Strasbourg,67000,67,48.578,7.758,https://www.association-era.org/,0,repertoire_national_2026
+,,L'École du Chat Libre d'Alsace,Sessenheim,67770,67,48.797,7.998,https://www.facebook.com/lecoleduchatlibredalsace/,0,repertoire_national_2026
+,,SPA de Haguenau,Haguenau,67500,67,48.822,7.796,https://www.spahaguenau.org/,0,repertoire_national_2026
+,,SPA de Moyenne Alsace,Ebersheim,67600,67,48.303,7.494,http://spa.moyennealsace.pagesperso-orange.fr/,0,repertoire_national_2026
+,,SPA de Saverne,Saverne,67700,67,48.736,7.382,https://www.spasaverne67.org/,0,repertoire_national_2026
+,,SPA de Strasbourg,Strasbourg,67200,67,48.600,7.729,https://www.spa-strasbourg.org/,0,repertoire_national_2026
+,,Animaux en Détresse,Wettolsheim Les Erlen,68920,68,48.045,7.355,http://www.adad91.org/,0,repertoire_national_2026
+,,La Ferme d'Henni le Cochon,Sainte-Marie-aux-Mines,68160,68,48.240,7.181,https://www.facebook.com/Refuge.Defense.Animale/,0,repertoire_national_2026
+,,Les Sabots d'Urcando,Kembs,68680,68,47.690,7.506,https://www.facebook.com/Urcando/,0,repertoire_national_2026
+,,SPA de Colmar & Environs,Colmar,68000,68,48.108,7.340,https://www.facebook.com/spa.colmar/,0,repertoire_national_2026
+,,SPA Mulhouse - Haute Alsace,Mulhouse,68100,68,47.749,7.347,https://www.spa-mulhouse.fr/,0,repertoire_national_2026
+,,ALED - Animaux Lyonnais en Détresse,Villeurbanne,69100,69,45.766,4.870,https://m.facebook.com/ALED-Animaux-Lyonnais-En-D%C3%A9tresse-201037984040490/,0,repertoire_national_2026
+,,ARChe - Association du Replacement du Cheval,Villefranche sur Saône,69400,69,45.988,4.719,https://sites.google.com/site/lapetiteboheme01/home,0,repertoire_national_2026
+,,Centre de Soins pour Animaux Sauvages du Lyonnais (CSOL / L'Hirondelle),,,69,,,https://csol.fr/,0,repertoire_national_2026
+,,Chats Libres Citoyens de Saint-Priest,Saint-Priest,69800,69,45.702,4.932,https://www.facebook.com/chatslibressaintpriest/,0,repertoire_national_2026
+,,Dispensaire SPA de Lyon (La SPA),Lyon,69003,69,45.748,4.872,https://www.la-spa.fr/,0,repertoire_national_2026
+,,Les Chats de Loyasse,Lyon,69005,69,45.760,4.814,https://leschatsdeloyasse.fr/,0,repertoire_national_2026
+,,Les Chevaux Murmurent,Mornant,69440,69,45.619,4.671,https://www.facebook.com/assoc.leschevauxmurmurent,0,repertoire_national_2026
+,,SPA - Refuge de Lyon Marennes,Marennes,69970,69,45.616,4.908,https://www.facebook.com/SpaRefugeLyonMarennes/,0,repertoire_national_2026
+,,Adopte 1 Chat - L211.27,Vesoul,70000,70,47.623,6.170,https://www.facebook.com/adopte1chat70/,0,repertoire_national_2026
+,,Association d'Accueil des Animaux,Champagney,70290,70,47.701,6.705,https://www.facebook.com/accueil.animaux70/,0,repertoire_national_2026
+,,Chat l'Ange 70,Luxeuil les Bains,70300,70,47.817,6.381,https://www.facebook.com/ACL70/,0,repertoire_national_2026
+,,SPA de Gray - Refuge Saint Adrien,Gray,70100,70,47.393,5.651,https://www.facebook.com/Gray-Spa-675634409223929/,0,repertoire_national_2026
+,,SPA de Vesoul - Boules de Poils,Dampvalley-lès-Colombe,70000,70,47.631,6.243,http://www.spa-vesoul.fr/,0,repertoire_national_2026
+,,"Il court, il Court, le Furet",Saint-Jean-de-Vaux,71640,71,46.809,4.703,https://www.associationfuret.fr/,0,repertoire_national_2026
+,,SPA de Chagny,Chagny,71150,71,46.910,4.763,https://sites.google.com/site/refugespachagny/,0,repertoire_national_2026
+,,SPA de la Région Chalonnaise - Refuge Ernest l'Henry,Chatenoy le royal,71880,71,46.792,4.825,http://www.spa-chalon71.fr/,0,repertoire_national_2026
+,,SPA de Mâcon - Refuge de la Grisière,Macon,71000,71,46.324,4.812,https://www.spa-macon.fr/,0,repertoire_national_2026
+,,SPA de Montceau-les Mines - Refuge Jean-Roche,Montceau-lès-Mines,71300,71,46.677,4.345,https://montceauspa.fr/,0,repertoire_national_2026
+,,Au Chat Zen,LE MANS,72000,72,47.996,0.196,https://auchatzen.com/,0,repertoire_national_2026
+,,Les Amis de Théophile,Loué,72540,72,47.994,-0.154,https://lesamisdetheophile.wixsite.com,0,repertoire_national_2026
+,,REFUGE LA FERME DES ARCHES - YVRE L'EVEQUE,Yvré-l,72530,72,48.006,0.278,https://www.la-spa.fr/,0,repertoire_national_2026
+,,Galop pour la Vie,Chambéry,73000,73,45.573,5.929,https://www.galoppourlavie.fr/,0,repertoire_national_2026
+,,Le Tétras Libre — Centre de Sauvegarde de la Faune Sauvage des Pays de Savoie,,,73,,,https://www.csfs-paysdesavoie.org/,0,repertoire_national_2026
+,,Les Amis des Bêtes - Refuge d'Aix les Bains,Aix les Bains,73100,73,45.698,5.933,https://amisdesbetes.site/,0,repertoire_national_2026
+,,Les Chats Libres de Chambery,Chambéry,73000,73,45.567,5.925,https://www.facebook.com/Les-Chats-Libres-de-Chamb%C3%A9ry-197579126982613/,0,repertoire_national_2026
+,,Les Furets Montagnards,Le Bourget du Lac,73370,73,45.656,5.849,https://www.facebook.com/princesse.fidji/,0,repertoire_national_2026
+,,SJPA - Refuge de L'Amoudon,Saint-Jean-de-Maurienne,73300,73,45.264,6.370,https://www.facebook.com/Savoie.Maurienne/,0,repertoire_national_2026
+,,SPA de Savoie,Chambéry,73000,73,45.602,5.926,http://www.spadesavoie.fr/,0,repertoire_national_2026
+,,Animaux Secours : Le Refuge de l'Espoir,Arthaz-Pont-Notre-Dame,74380,74,46.166,6.245,http://www.animaux-secours.fr/,0,repertoire_national_2026
+,,Ecole du Chat de Neuvecelle,Neuvecelle,74500,74,46.396,6.622,https://ecoleduchat-neuvecelle.jimdofree.com/,0,repertoire_national_2026
+,,Prestige Poneys,Vougy,74130,74,46.069,6.465,https://www.prestigeponeys.fr/,0,repertoire_national_2026
+,,SPA d'Annecy Marlioz,Marlioz,74270,74,46.030,6.010,https://www.spa-annecy-marlioz.fr/,0,repertoire_national_2026
+,,SPA du Chablais,Thonon-les-Bains,74200,74,46.352,6.460,http://spaduchablais.pagesperso-orange.fr/index_fichiers/accueil2.htm,0,repertoire_national_2026
+,,SPA la Vallée Blanche - Refuge de Cluses,Cluses,74300,74,46.056,6.573,https://www.facebook.com/LaSpadeCluses/,0,repertoire_national_2026
+,,Charade et Compagnie,Paris,,75,48.859,2.347,https://charadeetcompagnie.fr,1,repertoire-idf
+,,Club de Défense des Animaux Paris 12,Paris,75012,75,48.840,2.393,https://www.cda-paris12.com,1,repertoire-idf
+,,Comité du Chat Libre de Saint-Ambroise (Paris 11e),Paris,75011,75,48.859,2.347,https://www.chatsambroise.com,1,repertoire-idf
+,,École du Chat - Comité de Défense des Bêtes Libres (Paris 18e),Paris,75864,75,,,https://ecoleduchat.asso.fr,1,repertoire-idf
+,,Fondation 30 Millions d'Amis,Paris,75544,75,,,https://www.30millionsdamis.fr,1,repertoire-idf
+,,Fondation Assistance aux Animaux,Paris,75011,75,48.866,2.372,https://www.fondationassistanceauxanimaux.org,1,repertoire-idf
+,,Fondation Brigitte Bardot,Paris,75116,75,48.861,2.285,https://www.fondationbrigittebardot.fr,1,repertoire-idf
+,,Kitties in Paris,Paris,75015,75,48.834,2.295,https://kittiesinparis.fr,1,repertoire-idf
+,,L'École du Chat — Comité de Défense des Bêtes Libres (Paris 18e),Paris,75864,75,,,https://ecoleduchat.asso.fr,0,repertoire_national_2026
+,,La SPA - Siège social,Paris,75017,75,48.888,2.299,https://www.la-spa.fr,1,repertoire-idf
+,,La SPA — Société Protectrice des Animaux (siège social),Paris,75017,75,48.888,2.299,https://www.la-spa.fr,0,repertoire_national_2026
+,,Nine Lives Paris,Paris,,75,48.859,2.347,https://ninelives.fr,1,repertoire-idf
+,,Agir pour la vie animale (AVA),Cuy Saint-Fiacre,76220,76,49.513,1.697,https://www.cuy-saint-fiacre.fr/vie-locale/associations/ava/,0,repertoire_national_2026
+,,Le C.H.E.N.E,ALLOUVILLE-BELLEFOSSE,76590,76,,,https://associationchene.com/,0,repertoire_national_2026
+,,Le Refuge de la Grisoutière,HAUTOT-SUR-MER,76550,76,49.909,1.025,https://lagrisoutiere.fr,0,repertoire_national_2026
+,,REFUGE D' ETALONDES,Etalondes,76260,76,50.020,1.387,http://etalondes.spa.asso.fr/,0,repertoire_national_2026
+,,Refuge de la SNPA de Rouen,Rouen,76000,76,49.440,1.092,https://snpa.tv/,0,repertoire_national_2026
+,,Refuge du SFA,Hodeng-Hodenger,76780,76,49.540,1.607,http://sfanimaux.voila.net/,0,repertoire_national_2026
+,,SPA-ABEC,Etretat,76790,76,49.709,0.215,http://www.refuge-animaux-etretat.fr/RefugeEtretat/,0,repertoire_national_2026
+,,Ani'Meaux,Meaux,77100,77,48.959,2.903,https://animeaux.org,1,repertoire-idf
+,,Association Cat&Co,Coubert,77170,77,48.674,2.696,https://www.cat-and-co.com,1,repertoire-idf
+,,Association Cat&Co (Coubert),,,77,,,https://www.cat-and-co.com,0,repertoire_national_2026
+,,Association de Protection Animale du Sud Seine-et-Marne — Refuge « Pas Si Bêtes »,Vimpelles,77520,77,,,https://refugepassibetes.fr,0,repertoire_national_2026
+,,Chaperlipopette 77,Chaumes-en-Brie,77390,77,48.655,2.815,https://chaperlipopette77.e-monsite.com,1,repertoire-idf
+,,Chaperlipopette 77 (Chaumes-en-Brie),Chaumes-en-Brie,77390,77,48.655,2.815,https://chaperlipopette77.e-monsite.com,0,repertoire_national_2026
+,,École du Chat Libre de Villeparisis,Villeparisis,77270,77,48.944,2.615,https://www.ecole-chat-villeparisis.fr,1,repertoire-idf
+,,Fondation Assistance aux Animaux - Refuge de Villevaudé,Villevaudé,77410,77,48.907,2.666,https://www.fondationassistanceauxanimaux.org,1,repertoire-idf
+,,Fondation Assistance aux Animaux — Refuge de Villevaudé,Villevaudé,77410,77,48.907,2.666,https://www.fondationassistanceauxanimaux.org,0,repertoire_national_2026
+,,La SPA - Refuge de Vaux-le-Pénil,Vaux-le-Pénil,77000,77,48.520,2.715,https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/,1,repertoire-idf
+,,La SPA — Refuge de Vaux-le-Pénil,Vaux-le-Pénil,77000,77,48.520,2.715,https://www.la-spa.fr/etablissement/refuge-spa-de-vaux-le-penil/,0,repertoire_national_2026
+,,Refuge 30 Millions d'Amis de la Tuilerie,Saint-Hilliers,77160,77,48.631,3.250,https://www.30millionsdamis.fr,1,repertoire-idf
+,,Refuge 30 Millions d'Amis de la Tuilerie (Saint-Hilliers),Saint-Hilliers,77160,77,48.631,3.250,https://www.30millionsdamis.fr,0,repertoire_national_2026
+,,Refuge Pas Si Bêtes - APASSM,Vimpelles,77520,77,48.459,3.159,https://refugepassibetes.fr,1,repertoire-idf
+,,Chenil Intercommunal de Protection Animale du Mantois (CIPAM),,,78,,,https://cipam-buchelay.fr,0,repertoire_national_2026
+,,CIPAM - Chenil Intercommunal du Mantois,Buchelay,78200,78,48.982,1.678,https://cipam-buchelay.fr,1,repertoire-idf
+,,École du Chat de Poissy,Poissy,78300,78,48.930,2.033,https://sites.google.com/view/ecoleduchatdepoissy/accueil,1,repertoire-idf
+,,Fondation Brigitte Bardot - Refuge de Bazoches,Bazoches-sur-Guyonne,78490,78,48.767,1.853,https://www.fondationbrigittebardot.fr/la-fondation/arche-de-bb/refuge-bazoches/,1,repertoire-idf
+,,Fondation Brigitte Bardot — Refuge de Bazoches-sur-Guyonne,Bazoches-sur-Guyonne,78490,78,48.767,1.853,https://www.fondationbrigittebardot.fr/la-fondation/arche-de-bb/refuge-bazoches/,0,repertoire_national_2026
+,,La SPA - Refuge d'Hermeray,Hermeray,78125,78,48.653,1.675,https://www.la-spa.fr/etablissement/refuge-spa-dhermeray/,1,repertoire-idf
+,,La SPA - Refuge d'Orgeval,Orgeval,78630,78,48.904,1.937,https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/,1,repertoire-idf
+,,La SPA - Refuge de Plaisir,Plaisir,78370,78,48.800,1.931,https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/,1,repertoire-idf
+,,La SPA — Refuge d'Hermeray,Hermeray,78125,78,48.653,1.675,https://www.la-spa.fr/etablissement/refuge-spa-dhermeray/,0,repertoire_national_2026
+,,La SPA — Refuge d'Orgeval,Orgeval,78630,78,48.904,1.937,https://www.la-spa.fr/etablissement/refuge-spa-dorgeval/,0,repertoire_national_2026
+,,La SPA — Refuge de Plaisir,Plaisir,78370,78,48.800,1.931,https://www.la-spa.fr/etablissement/refuge-spa-de-plaisir/,0,repertoire_national_2026
+,,Les Amis des Bêtes,Porcheville,78440,78,48.977,1.774,http://lesamisdesbetes.asso.free.fr,1,repertoire-idf
+,,Les Amis des Bêtes (Porcheville / Mantes-la-Jolie),Porcheville,78440,78,48.977,1.774,http://lesamisdesbetes.asso.free.fr,0,repertoire_national_2026
+,,Patounes Sans Frontières,Mittainville,78125,78,48.664,1.634,https://www.patounessansfrontieres.org,1,repertoire-idf
+,,Patounes Sans Frontières (Mittainville),,,78,,,https://www.patounessansfrontieres.org,0,repertoire_national_2026
+,,SOS Animaux 78 - Refuge Lili Colin,Rocquencourt,78150,78,48.838,2.116,https://www.sosanimaux78.org,1,repertoire-idf
+,,SOS Animaux 78 — Refuge Lili Colin (Rocquencourt),,,78,,,https://www.sosanimaux78.org,0,repertoire_national_2026
+,,"Association Arche et Relais (équidés, secteur de Thouars)",,,79,,,https://www.archedesanimaux.fr/ (L'Arche des Animaux),0,repertoire_national_2026
+,,Délégation SPA des Deux-Sèvres,Niort,79010,79,,,http://deux-sevres.spa.asso.fr/ (JPA — Délégation SPA des Deux-Sèvres),0,repertoire_national_2026
+,,Maison SPA de Niort,Paris,75017,79,48.859,2.347,https://www.la-spa.fr (Comment joindre la SPA de Niort),0,repertoire_national_2026
+,,OPLA — On Peut Les Aider (Aiffres),Aiffres,79230,79,46.297,-0.420,https://onpeutlesaider.fr (OPLA — besoins),0,repertoire_national_2026
+,,ASDM,,,80,,,https://www.soutien-au-dr-mansour.org/le-refuge,0,repertoire_national_2026
+,,Association Anes pour Tous,Herleville,80340,80,49.863,2.750,http://anespourtous.fr,0,repertoire_national_2026
+,,Chathuttes,AMIENS,80000,80,49.892,2.290,http://www.chathuttes.fr,0,repertoire_national_2026
+,,CHIPNOUM,Hamelet,80800,80,49.906,2.528,https://associationchipnoum.forumactif.org/,0,repertoire_national_2026
+,,Refuge SPA de Poulainville,Poulainville,80260,80,49.949,2.305,http://spadepoulainville.free.fr/1.html,0,repertoire_national_2026
+,,"Le Chat Libre de Gaillac, Cordes et environs",Gaillac,81601,81,,,"http://chatlibregaillac.free.fr/ Animaux / Services · chats — pas d'installation, trappage-stérilisation, familles d'accueil",0,repertoire_national_2026
+,,Refuge SPA de Le Garric,Le Garric,81450,81,44.010,2.171,http://legarric.spa.asso.fr/,0,repertoire_national_2026
+,,Les Oubliés de Saint-Béart (Moissac / Castelsarrasin),,,82,,,http://www.lesoubliesdesaintbeart.fr/,0,repertoire_national_2026
+,,"Le Manège Enchanté des Perroquets (NAC — oiseaux, Fréjus)",Fréjus,83600,83,43.463,6.751,"http://www.perroquet-comportementaliste.org/ Animaux / Services · oiseaux (perroquets) — pas d'installation, placement et conseil comportemental",0,repertoire_national_2026
+,,Refuge de Brignoles,Brignoles,83170,83,43.387,6.107,http://refugebrignoles.e-monsite.com/,0,repertoire_national_2026
+,,Refuge de l'École du Chat d'Ollioules,Ollioules,83190,83,43.145,5.855,"http://www.ecoleduchat-ollioules.com/ Animaux / Services · chats — refuge, trappage-stérilisation, adoption",0,repertoire_national_2026
+,,Refuge de Lagoubran — « L'Auberge des Minous » (Toulon),Toulon,83200,83,43.127,5.905,http://refugechatstoulon.blog4ever.com/,0,repertoire_national_2026
+,,Refuge de Toulon (chiens),Toulon,83200,83,43.127,5.905,http://refuge-toulon.e-monsite.com/,0,repertoire_national_2026
+,,Adeo Animalis (Avignon),Avignon,84000,84,43.939,4.821,https://www.adeoanimalis.org/,0,repertoire_national_2026
+,,Association Française des Chinchillas de Compagnie (NAC),L'Isle-sur-la-Sorgue,84800,84,43.916,5.049,"http://www.chinchillas.asso.fr/ Animaux / Services · rongeurs (chinchillas) — pas d'installation, familles d'accueil",0,repertoire_national_2026
+,,Adopte1chat,Challans,85300,85,46.852,-1.881,https://www.facebook.com/adopt1chat/,0,repertoire_national_2026
+,,Galia,Fontenay le Comte,85200,85,46.457,-0.769,https://www.association-galia.fr/contact/,0,repertoire_national_2026
+,,La ferme des animaux sauvés de la mort (F.A.S.M.),Sainte Cécile,85110,85,46.744,-1.128,https://www.fasm85.fr/contact,0,repertoire_national_2026
+,,La main à la patte 85,La Roche-sur-Yon,85000,85,46.666,-1.430,https://association-lamainalapatte85.fr/,0,repertoire_national_2026
+,,Nuage 85390,Mouilleron Saint Germain,85390,85,46.676,-0.848,http://nuage85390.e-monsite.com/,0,repertoire_national_2026
+,,Refuge SPA de La Roche sur Yon,La Roche-sur-Yon,85000,85,46.700,-1.429,http://larochesuryon.spa.asso.fr,0,repertoire_national_2026
+,,A.S.A — Refuge de Châtellerault,Châtellerault,86100,86,46.838,0.528,https://spa-chatellerault.fr/ (SPA Châtellerault / ASA),0,repertoire_national_2026
+,,École du Chat Libre de Poitiers,Poitiers,86000,86,46.575,0.377,https://ecoleduchatlibrepoitiers.wordpress.com/ (École du chat libre de Poitiers),0,repertoire_national_2026
+,,Refuge de Secours et de Protection des Animaux dans la Vienne (SPA de Poitiers),Poitiers,86000,86,,,https://www.spa-poitiers.fr/ (SPA Poitiers — contact),0,repertoire_national_2026
+,,Ligue de Défense des Droits des Animaux (LDDA),Limoges,87003,87,,,http://ldda87.e-monsite.com/ (JPA — LDDA),0,repertoire_national_2026
+,,LPO Limousin,,,87,,,https://www.limousin-lpo.fr/ (LPO Limousin),0,repertoire_national_2026
+,,"SOS Faune Sauvage (centre de soins, Limousin)",,,87,,,https://www.sosfaunesauvage.fr/ (SOS Faune Sauvage),0,repertoire_national_2026
+,,SOS Mistigris 87 (Condat-sur-Vienne),,,87,,,https://sosmistigris87.jimdofree.com/ (SOS Mistigris 87),0,repertoire_national_2026
+,,SPA de Limoges et de la Haute-Vienne,Couzeix,87270,87,45.889,1.178,https://www.spa87.fr/ (SPA 87 — contact),0,repertoire_national_2026
+,,ASPA Vosges,Belmont sur Vair,88800,88,48.256,5.907,https://www.aspa-vosges.com/page/1221809-accueil,0,repertoire_national_2026
+,,"Chez Risson, le hérisson — centre de soins et de réhabilitation",,,88,,,https://chezrissonleherisson.fr/,0,repertoire_national_2026
+,,Crins Blancs,Relanges,88260,88,48.102,6.004,https://www.facebook.com/EcurieRetraiteCrinsBlancs/,0,repertoire_national_2026
+,,Le Paradis des Chats,Saint-Étienne-lès-Remiremont,88200,88,48.072,6.623,https://www.facebook.com/Association-Le-Paradis-Des-Chats-188817581725850/,0,repertoire_national_2026
+,,SPA Déodatienne - Refuge P. Belfort,Saint Dié,88100,88,48.272,6.906,https://www.facebook.com/spa.pbelfort/,0,repertoire_national_2026
+,,SVPA de Brouvelieures,Brouvelieures,88600,88,48.247,6.734,https://www.svpa.fr/,0,repertoire_national_2026
+,,Ranch de l'Espoir,Villefranche-Saint-Phal,89120,89,47.935,3.127,https://www.facebook.com/assoranchdelespoi/,0,repertoire_national_2026
+,,Refuge Equin - SPA Terre Plaine,St André en Terre Plaine,89420,89,47.480,4.059,https://www.facebook.com/refuge.equin.de.terre.plaine/,0,repertoire_national_2026
+,,Reptilian protect,Chaumot,89500,89,48.068,3.198,https://www.facebook.com/ReptilianProtect,0,repertoire_national_2026
+,,SPA de l'Yonne,Nailly,89100,89,48.203,3.203,https://www.spa-yonne.fr/,0,repertoire_national_2026
+,,Chat Dow et ses Amis,Delle,90100,90,47.504,6.993,https://www.facebook.com/chat.dow90/,0,repertoire_national_2026
+,,Defense Animale Belfort,Belfort,90000,90,47.645,6.854,https://www.defenseanimalebelfort.org/,0,repertoire_national_2026
+,,Les Sales Gosses,Belfort,90000,90,47.653,6.850,https://www.spabelfort.com/,0,repertoire_national_2026
+,,SPA de Belfort - Refuge l'Arche de Noé,Belfort,90000,90,47.642,6.871,https://www.spabelfort.com/,0,repertoire_national_2026
+,,Animaux Sans Foyer - Refuge de Montgeron,Montgeron,91230,91,48.705,2.455,https://refuge-montgeron-asf.com,1,repertoire-idf
+,,Animaux Sans Foyer — Refuge de Montgeron,,,91,,,https://refuge-montgeron-asf.com,0,repertoire_national_2026
+,,ARPA - Association Rissoise de Protection des Animaux,Ris-Orangis,91130,91,48.649,2.409,https://www.helloasso.com/associations/association-rissoise-de-protection-des-animaux,1,repertoire-idf
+,,Association Rissoise de Protection des Animaux (ARPA) — Ris-Orangis,,,91,,,https://www.helloasso.com/associations/association-rissoise-de-protection-des-animaux,0,repertoire_national_2026
+,,Association Saint-Roch — Refuge Saint-Roch (Saulx-les-Chartreux),Saulx-les-Chartreux,91160,91,48.675,2.257,https://www.refuge-saint-roch.com,0,repertoire_national_2026
+,,L'Arche de Bagheera,Méréville,91660,91,48.316,2.100,https://refuge-larche-de-bagheera.weebly.com,1,repertoire-idf
+,,L'Arche de Bagheera (Méréville),Méréville,91660,91,48.305,2.057,https://refuge-larche-de-bagheera.weebly.com,0,repertoire_national_2026
+,,L'Étoile Féline,Sainte-Geneviève-des-Bois,91700,91,48.639,2.328,https://letoilefeline.fr,1,repertoire-idf
+,,L'Étoile Féline (Sainte-Geneviève-des-Bois),,,91,,,https://letoilefeline.fr,0,repertoire_national_2026
+,,La SPA - Refuge de Chamarande,Chamarande,91730,91,48.533,2.209,https://www.la-spa.fr,1,repertoire-idf
+,,La SPA — Refuge de Chamarande,Chamarande,91730,91,48.533,2.209,https://www.la-spa.fr,0,repertoire_national_2026
+,,Les Petits Clochards,Savigny-sur-Orge,91600,91,48.685,2.349,https://www.lespetitsclochards.fr,1,repertoire-idf
+,,Les Petits Clochards (Savigny-sur-Orge),,,91,,,https://www.lespetitsclochards.fr,0,repertoire_national_2026
+,,Les Ti'Chats,Champlan,91160,91,48.708,2.274,https://lestichats.fr,1,repertoire-idf
+,,Pattes d'Souci,Marcoussis,91460,91,48.648,2.219,https://www.pattesdsouci.com,1,repertoire-idf
+,,Pattes d'Souci (Marcoussis),,,91,,,https://www.pattesdsouci.com,0,repertoire_national_2026
+,,Refuge Saint-Roch,Saulx-les-Chartreux,91160,91,48.675,2.257,https://www.refuge-saint-roch.com,1,repertoire-idf
+,,ACLP - Assistance aux Chats Libres de Puteaux,Puteaux,92800,92,48.886,2.230,https://chatsdeputeaux.fr,1,repertoire-idf
+,,ACLP — Assistance aux Chats Libres de Puteaux,Puteaux,92800,92,48.886,2.230,https://chatsdeputeaux.fr,0,repertoire_national_2026
+,,Chat Trap 92,Fontenay-aux-Roses,92260,92,48.784,2.286,https://www.chattrap92.fr,1,repertoire-idf
+,,École du Chat de Clichy-la-Garenne,Clichy,92110,92,48.908,2.317,https://www.ecoleduchat-clichy.fr,1,repertoire-idf
+,,L'École du Chat de Nanterre Parc,Nanterre,92000,92,48.890,2.225,http://ecoleduchat.nparc.free.fr,1,repertoire-idf
+,,La SPA - Refuge de Gennevilliers (Grammont),Gennevilliers,92230,92,48.946,2.304,https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/,1,repertoire-idf
+,,La SPA — Refuge de Gennevilliers (Grammont),Gennevilliers,92230,92,48.934,2.311,https://www.la-spa.fr/etablissement/refuge-spa-de-gennevilliers-grammont/,0,repertoire_national_2026
+,,Les Amis des Chats Libres de Bagneux (ACLB),Bagneux,92220,92,48.798,2.310,http://chatslibresbagneux.free.fr,1,repertoire-idf
+,,Un Ami O'Poil,Meudon,92190,92,48.804,2.234,https://www.unamiopoil.com,1,repertoire-idf
+,,Un Ami O'Poil (Meudon),,,92,,,https://www.unamiopoil.com,0,repertoire_national_2026
+,,A.C.R. - Association Chats des Rues,Montreuil,93100,93,48.856,2.442,https://www.chatsdesrues.org,1,repertoire-idf
+,,A.C.R. — Association Chats des Rues (Montreuil),Montreuil,93100,93,48.856,2.442,https://www.chatsdesrues.org,0,repertoire_national_2026
+,,École du Chat de Drancy,Drancy,93700,93,48.924,2.444,https://chat-adoption.com/wp/a-propos-de-ecole-du-chat-drancy/,1,repertoire-idf
+,,L'Arche de Villemomble,Villemomble,93250,93,48.887,2.509,https://www.larchedevillemomble.org,1,repertoire-idf
+,,ASCLAF - Chats Libres et Abandonnés de Fresnes,Fresnes,94260,94,48.754,2.324,https://www.refuge-asclaf.fr,1,repertoire-idf
+,,ASCLAF — Association pour la Sauvegarde des Chats Libres et Abandonnés de,Fresnes,94260,94,48.754,2.324,https://www.refuge-asclaf.fr,0,repertoire_national_2026
+,,ASMAA - Association Saint-Maurienne des Amis des Animaux,Saint-Maur-des-Fossés,94100,94,48.810,2.493,https://www.animaux-saint-maur.com,1,repertoire-idf
+,,ASMAA — Association Saint-Maurienne des Amis des Animaux,Saint-Maur-des-Fossés,94100,94,48.810,2.493,https://www.animaux-saint-maur.com,0,repertoire_national_2026
+,,Association Phoenix,Santeny,94440,94,48.734,2.580,https://phoenixasso94.e-monsite.com,1,repertoire-idf
+,,Association Phoenix (Santeny),Santeny,94440,94,48.734,2.580,https://phoenixasso94.e-monsite.com,0,repertoire_national_2026
+,,Association Stéphane Lamart,Boissy-Saint-Léger,94471,94,,,https://www.associationstephanelamart.com,1,repertoire-idf
+,,Le GRAAL,Charenton-le-Pont,94220,94,48.827,2.404,https://www.graal-defenseanimale.org,1,repertoire-idf
+,,Le GRAAL — Groupement de Réflexion et d'Action pour l'Animal (Charenton-le-Pont),Charenton-le-Pont,94220,94,48.827,2.404,https://www.graal-defenseanimale.org (mentions légales),0,repertoire_national_2026
+,,Les Chats de Limeil,Limeil-Brévannes,94450,94,48.748,2.492,http://www.leschatsdelimeil.org,1,repertoire-idf
+,,Les Chats de Limeil (Limeil-Brévannes),,,94,,,http://www.leschatsdelimeil.org,0,repertoire_national_2026
+,,AFELP - Association Féline de Cergy-Pontoise,Pontoise,95300,95,49.051,2.097,https://www.afelp.fr,1,repertoire-idf
+,,AFELP — Association Féline de Cergy-Pontoise,Pontoise,95300,95,49.051,2.097,https://www.afelp.fr,0,repertoire_national_2026
+,,Association Chat l'Heureux,Groslay,95410,95,48.985,2.351,https://chatlheureux.com,1,repertoire-idf
+,,Association Chat l'Heureux (Groslay),,,95,,,https://chatlheureux.com,0,repertoire_national_2026
+,,Association Le Refuge de Jade,Andilly,95580,95,49.006,2.298,https://www.le-refuge-de-jade.com,1,repertoire-idf
+,,Association Le Refuge de Jade (Andilly),Andilly,95580,95,49.006,2.298,https://www.le-refuge-de-jade.com (mentions légales),0,repertoire_national_2026
+,,Association Rêv'Animal,Cergy,95000,95,49.041,2.079,http://www.revanimal.org,1,repertoire-idf
+,,Association Rêv'Animal (Cergy),Cergy,95000,95,49.041,2.079,http://www.revanimal.org,0,repertoire_national_2026
+,,Association SOS Cat'Pattes,Montmorency,95160,95,48.989,2.322,https://www.soscatpattes.org,1,repertoire-idf
+,,Association SOS Cat'Pattes (Montmorency),,,95,,,https://www.soscatpattes.org,0,repertoire_national_2026
+,,L'Arche de Noé (Franconville),Franconville,95130,95,48.994,2.237,http://archedenoe95130.free.fr,0,repertoire_national_2026
+,,L'Arche de Noé Franconville,Franconville,95130,95,48.994,2.237,http://archedenoe95130.free.fr,1,repertoire-idf
+,,L'École du Chat Libre du Parisis,Cormeilles-en-Parisis,95240,95,48.970,2.196,https://chatsduparisis.fr,1,repertoire-idf
+,,L'École du Chat Libre du Parisis (Cormeilles-en-Parisis),Cormeilles-en-Parisis,95240,95,48.969,2.199,https://chatsduparisis.fr,0,repertoire_national_2026
+,,Bonne Heure des Ti-Cœurs Créoles de Sofaïa (Sainte-Rose),,,971,,,https://chezmabo.fr/ (Chez Mabo),0,repertoire_national_2026
+,,COPA Guadeloupe et Dépendances,Baie-Mahault,97122,971,16.255,-61.564,https://www.copaguadeloupe.com/ (COPA Guadeloupe — nous contacter),0,repertoire_national_2026
+,,Créole's & Co,,,971,,,https://www.creolesandco.com/ (Créole's & Co),0,repertoire_national_2026
+,,Kap Natirel (tortues marines de Guadeloupe),Vieux-Fort,97141,971,,,https://kapnatirel.org/ et www.tortuesmarinesguadeloupe.org (Kap Natirel — rapport d'activité (PDF)),0,repertoire_national_2026
+,,Les Loulous de Gwada (envoi vers la métropole),Eaubonne,95600,971,,,https://www.lesloulousdegwada.com (Les Loulous de Gwada — contact),0,repertoire_national_2026
+,,Secours Animaux Guadeloupe,,,971,,,https://www.secours-animaux-guadeloupe.fr/ (Secours Animaux Guadeloupe),0,repertoire_national_2026
+,,SPA de Guadeloupe — Refuge du Papillon,Les Abymes,97139,971,,,http://www.spa-guadeloupe.org (JPA — SPA de Guadeloupe),0,repertoire_national_2026
+,,AMDAC — Association Martiniquaise de Défense des Animaux de Compagnie,Fort-de-France,97200,972,14.611,-61.058,https://amdac-972.org/ (AMDAC 972 — s'informer),0,repertoire_national_2026
+,,Les Manicoubleus (Fort-de-France),Fort-de-France,97200,972,14.613,-61.085,https://www.lesmanicoubleus.com/ (Les Manicoubleus),0,repertoire_national_2026
+,,Les Sauvetages de Laure et Lina,,,972,,,https://sauvetages-laure-lina.fr/ (Les Sauvetages de Laure et Lina),0,repertoire_national_2026
+,,RETOM — Réseau Échouage Tortues Marines de Martinique,Le Robert,97231,972,14.706,-60.918,https://www.tortuesmarinesmartinique.org/ (DEAL Martinique — tortues marines),0,repertoire_national_2026
+,,RSP Martinique (Les Trois-Îlets),Les Trois-Îlets,97229,972,14.526,-61.004,https://rsp-martinique.sitew.fr/ (RSP Martinique),0,repertoire_national_2026
+,,SPA de Martinique (SPAM) — Refuge de Carrère,Le Lamentin,97232,972,14.585,-61.002,https://www.spamartinique.fr/ (SPA Martinique — missions refuges/fourrières),0,repertoire_national_2026
+,,Association Kwata (faune sauvage et tortues marines de Guyane),Cayenne,97300,973,4.943,-52.326,https://kwata.net/ (Association Kwata),0,repertoire_national_2026
+,,Doggy Oasis International (Rémire-Montjoly),Rémire-Montjoly,97354,973,4.914,-52.272,https://www.doggyoasis.org/ (Doggy Oasis — contactez-nous),0,repertoire_national_2026
+,,Refuge SPA de Kourou,Kourou,97310,973,5.155,-52.663,http://kourou.spa.asso.fr/ (JPA — Refuge SPA de Kourou),0,repertoire_national_2026
+,,APPAR — Agir Pour Protéger les Animaux Réunionnais (La Possession),La Possession,97419,974,-20.966,55.328,http://appar.re/ (JPA — APPAR),0,repertoire_national_2026
+,,AREPA — Association Réunionnaise de Protection Animale (Saint-Benoît),Saint-Benoît,97470,974,-21.057,55.698,http://www.arepa.over-blog.com (JPA — AREPA),0,repertoire_national_2026
+,,Kélonia — observatoire et centre de soins des tortues marines (Saint-Leu),Saint-Leu,97436,974,-21.152,55.280,https://museesreunion.fr/kelonia/ (Musées de La Réunion — Kélonia),0,repertoire_national_2026
+,,Refuge Ti Lou (Le Tampon),Le Tampon,97430,974,-21.281,55.549,https://tilou.re/,0,repertoire_national_2026
+,,"Réunion Protection Animale (RPA, Saint-Paul)",Saint-Paul,97434,974,,,https://rpa974.wordpress.com/ (RPA 974),0,repertoire_national_2026
+,,SEOR — Société d'Études Ornithologiques de La Réunion (centre de sauvegarde),Saint-André,97440,974,-20.930,55.652,https://www.seor.fr/ (SEOR — localisation),0,repertoire_national_2026
+,,SPA du Sud de l'île de La Réunion,Saint-Pierre,97410,974,-21.326,55.439,http://spasud.re/ (JPA — SPA du Sud de La Réunion),0,repertoire_national_2026
+,,Oulanga Na Nyamba (tortues marines de Mayotte),Dzaoudzi-Labattoir,97615,976,-12.786,45.279,https://oulangananyamba.com/ (Oulanga Na Nyamba),0,repertoire_national_2026
