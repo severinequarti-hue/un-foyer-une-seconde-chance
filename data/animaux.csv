@@ -1,1 +1,1 @@
-id,nom,espece,sexe,age_mois,gabarit_adulte,departement,ville,association,association_ref,annonce_url,mode,urgence,urgence_date_limite,urgence_confirmee_par,date_verification,verifie_par,statut,besoins,sante,description_courte
+id,nom,espece,sexe,age_mois,gabarit_adulte,departement,ville,association,association_ref,annonce_url,mode,urgence,urgence_date_limite,urgence_confirmee_par,date_verification,verifie_par,statut,besoins,sante,description_courte,photo,photo_autorisation

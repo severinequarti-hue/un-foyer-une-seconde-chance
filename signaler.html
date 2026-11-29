@@ -50,7 +50,7 @@
     <ul>
       <li>l'urgence a été confirmée par la fourrière ou par l'association, et vous dites par qui et quand ;</li>
       <li>il y a un lien vers une annonce publique (association, fourrière, ou post public du relais) ;</li>
-      <li>aucune photo n'est reprise : le site renvoie vers l'annonce ;</li>
+      <li>une photo n'est affichée que si vous l'envoyez et cochez l'autorisation ;</li>
       <li>une fiche d'urgence qui n'est pas reconfirmée au bout de 7 jours est retirée automatiquement.</li>
     </ul>
   </div>
@@ -85,6 +85,14 @@
       </div>
       <label class="champ" for="description">En quelques mots <span class="aide">Caractère, santé, besoins particuliers (280 caractères au plus, sans téléphone ni adresse)</span></label>
       <textarea id="description" name="description_courte" maxlength="280"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Photo</legend>
+      <p class="aide" style="margin:0 0 8px">Une photo donne beaucoup plus de chances à l'animal. Vous la joindrez à l'e-mail à l'étape suivante.</p>
+      <div class="choix">
+        <label><input type="checkbox" name="photo_ok" value="oui"> J'ai le droit de partager cette photo et j'autorise son affichage sur le site</label>
+      </div>
     </fieldset>
 
     <fieldset>
@@ -137,6 +145,7 @@
   <section id="envoi" hidden>
     <h2>Votre signalement est prêt</h2>
     <p>Appuyez sur « Envoyer par e-mail » : votre messagerie s'ouvre avec le texte déjà rempli, il ne reste qu'à envoyer.</p>
+    <p id="rappel-photo" class="regles" hidden>📎 <strong>N'oubliez pas de joindre la photo</strong> à l'e-mail (trombone ou « Joindre un fichier ») avant d'envoyer.</p>
     <a id="mail" class="bouton principal" href="#">Envoyer par e-mail</a>
     <button id="copier" class="secondaire" type="button">Copier le texte</button>
     <p class="aide" id="adresse"></p>
@@ -171,7 +180,7 @@ function verifier(d) {
 }
 
 // Ligne prête à coller dans data/animaux.csv
-const COLONNES = ["id","nom","espece","sexe","age_mois","gabarit_adulte","departement","ville","association","association_ref","annonce_url","mode","urgence","urgence_date_limite","urgence_confirmee_par","date_verification","verifie_par","statut","besoins","sante","description_courte"];
+const COLONNES = ["id","nom","espece","sexe","age_mois","gabarit_adulte","departement","ville","association","association_ref","annonce_url","mode","urgence","urgence_date_limite","urgence_confirmee_par","date_verification","verifie_par","statut","besoins","sante","description_courte","photo","photo_autorisation"];
 const csv = (v) => /[",\n;]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v ?? "");
 
 function ligneCsv(d) {
@@ -182,13 +191,16 @@ function ligneCsv(d) {
   if (d.ok_dogs === "oui" && d.espece === "chien") besoins.push("ok_dogs_all");
   if (d.ok_dogs === "non" || d.ok_cats === "non") besoins.push("no_other_animals");
   if (mois >= 96) besoins.push("senior_care");
+  const id = `${d.confirme_le}-${d.nom.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "")}`;
   const fiche = {
-    id: `${d.confirme_le}-${d.nom.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "")}`,
+    id,
     nom: d.nom, espece: d.espece, sexe: d.sexe, age_mois: (d.age_ans || d.age_mois) ? mois : "",
     gabarit_adulte: d.gabarit_adulte, departement: d.departement.toUpperCase(), ville: d.ville, association: d.association,
     association_ref: "", annonce_url: d.annonce_url, mode: d.mode, urgence: d.urgence,
     urgence_date_limite: d.urgence_date_limite, urgence_confirmee_par: `${d.confirme_par} (${d.role}), le ${d.confirme_le}`,
     date_verification: "", verifie_par: "", statut: "disponible", besoins: besoins.join(";"), sante: "", description_courte: d.description_courte,
+    photo: d.photo_ok ? `photos/${id}.jpg` : "",
+    photo_autorisation: d.photo_ok ? `${d.role}, formulaire du ${new Date().toISOString().slice(0, 10)}` : "",
   };
   return COLONNES.map((c) => csv(fiche[c])).join(",");
 }
@@ -207,6 +219,7 @@ function texte(d) {
     `Entente : chats ${oui(d.ok_cats)}, chiens ${oui(d.ok_dogs)}, enfants ${oui(d.ok_children)}`,
     `Description : ${d.description_courte || "-"}`,
     `Signalé par : ${d.role}`,
+    `Photo : ${d.photo_ok ? "jointe, affichage autorisé" : "non"}`,
     ``,
     `--- ligne technique (ne pas modifier) ---`,
     ligneCsv(d),
@@ -229,6 +242,7 @@ f.addEventListener("submit", (ev) => {
     $("#mail").hidden = true;
     $("#adresse").textContent = "L'adresse de réception n'est pas encore configurée.";
   }
+  $("#rappel-photo").hidden = !d.photo_ok;
   $("#envoi").hidden = false;
   $("#envoi").scrollIntoView({ behavior: "smooth" });
 });

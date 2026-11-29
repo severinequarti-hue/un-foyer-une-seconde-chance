@@ -1,0 +1,1 @@
+Photos des animaux, uniquement avec l'autorisation de la personne qui les a fournies (voir data/README.md).
