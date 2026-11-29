@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signaler une urgence · Un foyer, une seconde chance</title>
+<style>
+  :root { --vert: #205b46; --vert-fonce: #173e30; --vert-pale: #edf5ef; --fond: #f7f8f5; --texte: #18382d; --gris: #60776c; --bord: #dce7df; --rouge: #b3261e; --ambre: #785300; --ambre-pale: #fff2d8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fond); color: var(--texte); line-height: 1.5; }
+  header { background: var(--rouge); color: #fff; padding: 24px 16px; }
+  header a { color: #fff; }
+  header h1 { margin: 6px 0 8px; font-size: clamp(24px, 6vw, 36px); line-height: 1.15; }
+  header p { margin: 0; max-width: 640px; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  fieldset { border: 1px solid var(--bord); background: #fff; border-radius: 16px; padding: 16px; margin: 0 0 14px; }
+  legend { font-weight: 700; font-size: 18px; padding: 0 6px; }
+  label.champ { display: block; font-weight: 600; margin: 12px 0 4px; }
+  label.champ:first-of-type { margin-top: 2px; }
+  .aide { color: var(--gris); font-size: 14px; font-weight: 400; display: block; }
+  input[type=text], input[type=url], input[type=date], input[type=number], select, textarea { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #b8cfc3; border-radius: 12px; background: #fff; color: var(--texte); font-family: inherit; }
+  textarea { min-height: 90px; }
+  .choix { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choix label { flex: 1 1 120px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--bord); border-radius: 12px; padding: 10px 12px; cursor: pointer; min-height: 44px; }
+  .choix input { width: 20px; height: 20px; accent-color: var(--vert); margin: 0; }
+  label:has(input:checked) { border-color: var(--vert); background: var(--vert-pale); }
+  .ententes { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; }
+  .ententes select { width: auto; padding: 8px; }
+  .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .regles { background: var(--ambre-pale); color: var(--ambre); border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+  .regles ul { margin: 6px 0 0; padding-left: 20px; }
+  button, .bouton { display: block; width: 100%; padding: 15px; font-size: 17px; font-weight: 700; border: 0; border-radius: 14px; cursor: pointer; text-align: center; text-decoration: none; margin-top: 10px; }
+  .principal { color: #fff; background: var(--vert); }
+  .secondaire { color: var(--vert); background: var(--vert-pale); }
+  .erreurs { color: var(--rouge); font-weight: 600; }
+  #apercu { white-space: pre-wrap; background: #fff; border: 1px dashed #b8cfc3; border-radius: 12px; padding: 12px; font-size: 14px; }
+  @media (max-width: 420px) { .deux { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <a href="index.html">← Accueil</a>
+  <h1>🚨 Signaler un animal en urgence</h1>
+  <p>Pour les associations, les refuges et les bénévoles qui relaient. Chaque signalement est vérifié avant d'être affiché, puis mis en avant auprès des personnes dont le quotidien lui convient.</p>
+</header>
+
+<main>
+  <div class="regles">
+    <strong>Pour qu'un signalement soit publié :</strong>
+    <ul>
+      <li>l'urgence a été confirmée par la fourrière ou par l'association, et vous dites par qui et quand ;</li>
+      <li>il y a un lien vers une annonce publique (association, fourrière, ou post public du relais) ;</li>
+      <li>aucune photo n'est reprise : le site renvoie vers l'annonce ;</li>
+      <li>une fiche d'urgence qui n'est pas reconfirmée au bout de 7 jours est retirée automatiquement.</li>
+    </ul>
+  </div>
+
+  <form id="f" novalidate>
+    <fieldset>
+      <legend>L'animal</legend>
+      <label class="champ" for="nom">Nom *</label>
+      <input id="nom" name="nom" type="text" required>
+      <p class="aide" style="margin:10px 0 4px">Espèce *</p>
+      <div class="choix">
+        <label><input type="radio" name="espece" value="chien" required> Chien</label>
+        <label><input type="radio" name="espece" value="chat"> Chat</label>
+      </div>
+      <p class="aide" style="margin:10px 0 4px">Sexe</p>
+      <div class="choix">
+        <label><input type="radio" name="sexe" value="femelle"> Femelle</label>
+        <label><input type="radio" name="sexe" value="male"> Mâle</label>
+        <label><input type="radio" name="sexe" value="" checked> Je ne sais pas</label>
+      </div>
+      <div class="deux">
+        <div><label class="champ" for="age_ans">Âge (années)</label><input id="age_ans" name="age_ans" type="number" min="0" max="25" step="1" inputmode="numeric"></div>
+        <div><label class="champ" for="age_mois">et mois</label><input id="age_mois" name="age_mois" type="number" min="0" max="11" step="1" inputmode="numeric"></div>
+      </div>
+      <label class="champ" for="gabarit">Taille adulte</label>
+      <select id="gabarit" name="gabarit_adulte"><option value="">Je ne sais pas</option><option value="petit">Petit</option><option value="moyen">Moyen</option><option value="grand">Grand</option></select>
+      <p class="aide" style="margin:12px 0 4px">S'entend avec…</p>
+      <div class="ententes">
+        <span>les chats</span><select name="ok_cats"><option value="">?</option><option value="oui">Oui</option><option value="non">Non</option></select>
+        <span>les chiens</span><select name="ok_dogs"><option value="">?</option><option value="oui">Oui</option><option value="non">Non</option></select>
+        <span>les enfants</span><select name="ok_children"><option value="">?</option><option value="oui">Oui</option><option value="non">Non</option></select>
+      </div>
+      <label class="champ" for="description">En quelques mots <span class="aide">Caractère, santé, besoins particuliers (280 caractères au plus, sans téléphone ni adresse)</span></label>
+      <textarea id="description" name="description_courte" maxlength="280"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>L'urgence</legend>
+      <p class="aide" style="margin:0 0 4px">Situation *</p>
+      <div class="choix">
+        <label><input type="radio" name="urgence" value="fourriere" required> En fourrière</label>
+        <label><input type="radio" name="urgence" value="urgence_confirmee"> Autre urgence (abandon, refuge plein, maltraitance…)</label>
+      </div>
+      <label class="champ" for="date_limite">Date limite <span class="aide">Obligatoire pour une fourrière</span></label>
+      <input id="date_limite" name="urgence_date_limite" type="date">
+      <label class="champ" for="confirme_par">Qui a confirmé l'urgence, et comment ? *<span class="aide">Ex. : « Fourrière de X, par téléphone » ou « Association Y, message Facebook »</span></label>
+      <input id="confirme_par" name="confirme_par" type="text" required>
+      <label class="champ" for="confirme_le">Confirmé le *</label>
+      <input id="confirme_le" name="confirme_le" type="date" required>
+      <p class="aide" style="margin:10px 0 4px">Cherche *</p>
+      <div class="choix">
+        <label><input type="radio" name="mode" value="adoption"> Un adoptant</label>
+        <label><input type="radio" name="mode" value="accueil"> Une famille d'accueil</label>
+        <label><input type="radio" name="mode" value="les_deux" checked> Les deux</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Où il est</legend>
+      <label class="champ" for="structure">Fourrière, refuge ou association qui en a la charge *</label>
+      <input id="structure" name="association" type="text" required>
+      <div class="deux">
+        <div><label class="champ" for="departement">Département *</label><input id="departement" name="departement" type="text" maxlength="3" placeholder="92" required></div>
+        <div><label class="champ" for="ville">Ville</label><input id="ville" name="ville" type="text"></div>
+      </div>
+      <label class="champ" for="lien">Lien vers l'annonce publique * <span class="aide">Commence par https://</span></label>
+      <input id="lien" name="annonce_url" type="url" placeholder="https://" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Vous</legend>
+      <div class="choix">
+        <label><input type="radio" name="role" value="association" required> Association / refuge</label>
+        <label><input type="radio" name="role" value="fourriere"> Fourrière</label>
+        <label><input type="radio" name="role" value="benevole"> Bénévole qui relaie</label>
+      </div>
+      <p class="aide" style="margin-top:8px">Nous ne demandons ni votre nom ni votre téléphone : la réponse se fera par e-mail, depuis l'adresse avec laquelle vous envoyez le signalement.</p>
+    </fieldset>
+
+    <p id="erreurs" class="erreurs" role="alert"></p>
+    <button class="principal" type="submit">Préparer le signalement</button>
+  </form>
+
+  <section id="envoi" hidden>
+    <h2>Votre signalement est prêt</h2>
+    <p>Appuyez sur « Envoyer par e-mail » : votre messagerie s'ouvre avec le texte déjà rempli, il ne reste qu'à envoyer.</p>
+    <a id="mail" class="bouton principal" href="#">Envoyer par e-mail</a>
+    <button id="copier" class="secondaire" type="button">Copier le texte</button>
+    <p class="aide" id="adresse"></p>
+    <div id="apercu"></div>
+  </section>
+</main>
+
+<script type="module">
+// Adresse qui reçoit les signalements. Une seule ligne à changer.
+const CONTACT = "";
+
+const $ = (s) => document.querySelector(s);
+const f = $("#f");
+$("#confirme_le").value = new Date().toISOString().slice(0, 10);
+
+function lire() {
+  const d = Object.fromEntries(new FormData(f));
+  for (const k in d) d[k] = String(d[k]).trim();
+  return d;
+}
+
+function verifier(d) {
+  const e = [];
+  for (const [k, nom] of [["nom", "le nom"], ["espece", "l'espèce"], ["urgence", "la situation"], ["confirme_par", "qui a confirmé"], ["confirme_le", "la date de confirmation"], ["association", "la structure"], ["departement", "le département"], ["annonce_url", "le lien"], ["role", "votre rôle"]]) {
+    if (!d[k]) e.push(`il manque ${nom}`);
+  }
+  if (d.urgence === "fourriere" && !d.urgence_date_limite) e.push("il manque la date limite de fourrière");
+  if (d.annonce_url && !/^https:\/\/\S+$/.test(d.annonce_url)) e.push("le lien doit commencer par https://");
+  if (d.departement && !/^(\d{2}|2A|2B|97\d)$/i.test(d.departement)) e.push("le département doit être un numéro (ex. 92, 2A, 974)");
+  if (/[\w.+-]+@[\w-]+\.[\w.]+|(?:\+33|0)[1-9](?:[ .-]?\d{2}){4}/.test(d.description_courte || "")) e.push("pas de téléphone ni d'e-mail dans la description");
+  return e;
+}
+
+// Ligne prête à coller dans data/animaux.csv
+const COLONNES = ["id","nom","espece","sexe","age_mois","gabarit_adulte","departement","ville","association","association_ref","annonce_url","mode","urgence","urgence_date_limite","urgence_confirmee_par","date_verification","verifie_par","statut","besoins","sante","description_courte"];
+const csv = (v) => /[",\n;]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v ?? "");
+
+function ligneCsv(d) {
+  const mois = (Number(d.age_ans) || 0) * 12 + (Number(d.age_mois) || 0);
+  const besoins = [];
+  if (d.ok_cats === "oui") besoins.push("ok_cats");
+  if (d.ok_children === "oui") besoins.push("ok_children");
+  if (d.ok_dogs === "oui" && d.espece === "chien") besoins.push("ok_dogs_all");
+  if (d.ok_dogs === "non" || d.ok_cats === "non") besoins.push("no_other_animals");
+  if (mois >= 96) besoins.push("senior_care");
+  const fiche = {
+    id: `${d.confirme_le}-${d.nom.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "")}`,
+    nom: d.nom, espece: d.espece, sexe: d.sexe, age_mois: (d.age_ans || d.age_mois) ? mois : "",
+    gabarit_adulte: d.gabarit_adulte, departement: d.departement.toUpperCase(), ville: d.ville, association: d.association,
+    association_ref: "", annonce_url: d.annonce_url, mode: d.mode, urgence: d.urgence,
+    urgence_date_limite: d.urgence_date_limite, urgence_confirmee_par: `${d.confirme_par} (${d.role}), le ${d.confirme_le}`,
+    date_verification: "", verifie_par: "", statut: "disponible", besoins: besoins.join(";"), sante: "", description_courte: d.description_courte,
+  };
+  return COLONNES.map((c) => csv(fiche[c])).join(",");
+}
+
+function texte(d) {
+  const oui = (v) => (v === "oui" ? "oui" : v === "non" ? "non" : "?");
+  return [
+    `SIGNALEMENT D'URGENCE`,
+    ``,
+    `Animal : ${d.nom} (${d.espece}${d.sexe ? ", " + d.sexe : ""}${d.age_ans || d.age_mois ? ", " + (d.age_ans || 0) + " an(s) " + (d.age_mois || 0) + " mois" : ""}${d.gabarit_adulte ? ", " + d.gabarit_adulte : ""})`,
+    `Situation : ${d.urgence === "fourriere" ? "fourrière" : "autre urgence"}${d.urgence_date_limite ? ", date limite " + d.urgence_date_limite : ""}`,
+    `Confirmé par : ${d.confirme_par}, le ${d.confirme_le}`,
+    `Cherche : ${d.mode === "les_deux" ? "adoptant ou famille d'accueil" : d.mode === "adoption" ? "adoptant" : "famille d'accueil"}`,
+    `Structure : ${d.association}, ${d.ville ? d.ville + " " : ""}(${d.departement})`,
+    `Annonce : ${d.annonce_url}`,
+    `Entente : chats ${oui(d.ok_cats)}, chiens ${oui(d.ok_dogs)}, enfants ${oui(d.ok_children)}`,
+    `Description : ${d.description_courte || "-"}`,
+    `Signalé par : ${d.role}`,
+    ``,
+    `--- ligne technique (ne pas modifier) ---`,
+    ligneCsv(d),
+  ].join("\n");
+}
+
+f.addEventListener("submit", (ev) => {
+  ev.preventDefault();
+  const d = lire();
+  const e = verifier(d);
+  $("#erreurs").textContent = e.length ? "À compléter : " + e.join(" ; ") + "." : "";
+  if (e.length) return;
+  const t = texte(d);
+  $("#apercu").textContent = t;
+  const sujet = `Urgence : ${d.nom} (${d.departement})`;
+  if (CONTACT) {
+    $("#mail").href = `mailto:${CONTACT}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(t)}`;
+    $("#adresse").textContent = `Si votre messagerie ne s'ouvre pas, copiez le texte et envoyez-le à ${CONTACT}.`;
+  } else {
+    $("#mail").hidden = true;
+    $("#adresse").textContent = "L'adresse de réception n'est pas encore configurée.";
+  }
+  $("#envoi").hidden = false;
+  $("#envoi").scrollIntoView({ behavior: "smooth" });
+});
+
+$("#copier").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText($("#apercu").textContent); $("#copier").textContent = "Texte copié ✓"; }
+  catch { $("#copier").textContent = "Sélectionnez le texte ci-dessous pour le copier"; }
+});
+</script>
+</body>
+</html>
