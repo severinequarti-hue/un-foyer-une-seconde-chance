@@ -46,6 +46,12 @@
   .carte { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 16px; margin: 10px 0; }
   .carte.urgente { border: 2px solid var(--rouge); }
   .carte h3 { margin: 0; font-size: 21px; }
+  .media { position: relative; margin: -16px -16px 14px; border-radius: 15px 15px 0 0; overflow: hidden; aspect-ratio: 4 / 3; background: var(--vert-pale); display: grid; place-items: center; }
+  .carte.urgente .media { border-radius: 14px 14px 0 0; }
+  .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .media .sans-photo { font-size: 72px; opacity: .55; text-align: center; line-height: 1.1; }
+  .media .sans-photo small { display: block; font-size: 14px; color: var(--gris); opacity: 1; margin-top: 6px; }
+  .media .badge.rouge { position: absolute; left: 10px; top: 10px; font-size: 15px; padding: 6px 11px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
   .meta { color: var(--gris); margin: 2px 0 8px; font-size: 15px; }
   .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
   .badge { font-size: 13px; padding: 4px 9px; border-radius: 8px; background: var(--vert-pale); color: var(--vert); font-weight: 600; }
@@ -277,8 +283,12 @@ function carte(e) {
   const a = e.animal;
   const urgente = e.priorite < 2;
   const badges = [];
-  if (a.urgence === "fourriere" && urgente) badges.push(`<span class="badge rouge">🚨 Fourrière${a.urgence_date_limite ? " · " + joursRestants(a.urgence_date_limite) : ""}</span>`);
-  else if (a.urgence === "urgence_confirmee" && urgente) badges.push(`<span class="badge rouge">🚨 Urgence confirmée</span>`);
+  let alerte = "";
+  if (a.urgence === "fourriere" && urgente) alerte = `<span class="badge rouge">🚨 Fourrière${a.urgence_date_limite ? " · " + joursRestants(a.urgence_date_limite) : ""}</span>`;
+  else if (a.urgence === "urgence_confirmee" && urgente) alerte = `<span class="badge rouge">🚨 Urgence confirmée</span>`;
+  const media = a.photo && a.photo_autorisation
+    ? `<div class="media"><img src="data/${esc(a.photo)}" alt="${esc(a.nom)}" loading="lazy">${alerte}</div>`
+    : `<div class="media"><div class="sans-photo">${a.espece === "chat" ? "🐱" : "🐶"}<small>${a.demo ? "Animal fictif" : "Photo sur l'annonce"}</small></div>${alerte}</div>`;
   const nb = e.raisons.length + e.points_attention.length;
   badges.push(`<span class="badge">${nb ? `Besoins couverts : ${e.raisons.length} sur ${nb}` : "Pas de besoin particulier"}</span>`);
   badges.push(`<span class="badge">${a.mode === "adoption" ? "À adopter" : a.mode === "accueil" ? "Famille d'accueil" : "Adoption ou accueil"}</span>`);
@@ -298,6 +308,7 @@ function carte(e) {
     : `<a class="lien" href="${esc(a.annonce_url)}" target="_blank" rel="noopener">Voir l'annonce chez ${esc(a.association)} ↗</a>`;
 
   return `<article class="carte${urgente ? " urgente" : ""}">
+    ${media}
     <h3>${esc(a.nom)}</h3>
     <p class="meta">${esc(infos)}<br>${lieu}<br>${esc(a.association)}</p>
     <div class="badges">${badges.join("")}</div>

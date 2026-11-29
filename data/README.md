@@ -47,10 +47,12 @@ Le fichier ne contient pour l'instant que l'en-tête. **Une ligne = un animal r�
 | `besoins` | | Identifiants de `moteur/criteres.js` séparés par `;` |
 | `sante` | | `identified;vaccinated;sterilized;tested` |
 | `description_courte` | | 280 caractères au plus, **reformulée**, sans coordonnées |
+| `photo` | | Fichier dans `data/photos/` (ex. `photos/2026-11-30-ganja.jpg`) |
+| `photo_autorisation` | si photo | Qui a autorisé l'affichage, et quand (ex. « relais bénévole, formulaire du 30/11 ») |
 
 ### Règles de collecte
 
-1. **Pas de photo, jamais.** Le lien vers l'annonce suffit : la personne voit les photos chez l'association.
+1. **Une photo seulement avec autorisation.** Elle est fournie par la personne qui signale l'animal (association, fourrière ou bénévole), qui coche « j'autorise l'affichage ». Jamais de photo récupérée seule sur Facebook ou un autre site. Le fichier est rangé dans `data/photos/`, réduit à 900 px de large.
 2. **Pas de copier-coller du texte de l'annonce.** On en tire des faits (âge, besoins, ententes) et on reformule en une phrase.
 3. **Une urgence a toujours une source.** « Urgent » écrit sur une annonce ne suffit pas : on note qui l'a confirmé et quand. Sans source, la fiche est rangée en `aucune`.
 4. **Fraîcheur.** Une urgence non revérifiée depuis 7 jours, ou une fiche ordinaire non revérifiée depuis 30 jours, est masquée automatiquement.

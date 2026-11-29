@@ -4,10 +4,11 @@
  * Usage : node outils/valider-echantillon.js data/animaux.csv
  *
  * Bloquant (erreur)  : champ obligatoire absent, critère inconnu, urgence sans
- *                      source, lien non officiel, colonne photo, coordonnées personnelles.
+ *                      source, lien non officiel, coordonnées personnelles,
+ *                      photo sans autorisation ou hébergée ailleurs que dans data/photos/.
  * Avertissement      : association absente de l'annuaire, fiche à revérifier.
  */
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { lireCsv } from "./csv.js";
 import { CRITERIA_BY_ID, HEALTH_STATUS } from "../moteur/criteres.js";
 import { FRAICHEUR_JOURS } from "../moteur/compatibilite.js";
@@ -28,6 +29,8 @@ const ENUMS = {
   statut: ["disponible", "reserve", "adopte", "place_en_accueil", "inconnu"],
 };
 const OBLIGATOIRES = ["id", "nom", "espece", "departement", "association", "annonce_url", "mode", "urgence", "date_verification", "verifie_par", "statut"];
+// « photo » et « photo_autorisation » sont permises : une photo n'est affichée qu'avec l'accord écrit de qui la fournit.
+const AUTORISEES = new Set(["photo", "photo_autorisation"]);
 const INTERDITS = /photo|image|img|email|telephone|tel_|portable/i;
 const PERSO = /[\w.+-]+@[\w-]+\.[\w.]+|(?:\+33|0)[1-9](?:[ .-]?\d{2}){4}/;
 
@@ -35,7 +38,7 @@ const erreurs = [], avertissements = [];
 const today = new Date();
 
 for (const col of Object.keys(lignes[0] ?? {})) {
-  if (INTERDITS.test(col)) erreurs.push(`colonne interdite « ${col} » : aucune photo ni coordonnée dans l'échantillon`);
+  if (!AUTORISEES.has(col) && INTERDITS.test(col)) erreurs.push(`colonne interdite « ${col} » : aucune coordonnée, et les photos passent par la colonne « photo »`);
 }
 
 const ids = new Set();
@@ -57,6 +60,11 @@ lignes.forEach((a, i) => {
   const urgent = a.urgence === "fourriere" || a.urgence === "urgence_confirmee";
   if (urgent && !a.urgence_confirmee_par) erreurs.push(`${ou} : urgence sans source de confirmation`);
   if (a.urgence === "fourriere" && !a.urgence_date_limite) avertissements.push(`${ou} : sortie de fourrière sans date limite connue`);
+  if (a.photo) {
+    if (!a.photo_autorisation) erreurs.push(`${ou} : photo sans autorisation (indiquer qui l'a autorisée et quand)`);
+    if (!/^photos\/[\w.-]+\.(jpe?g|png|webp)$/i.test(a.photo)) erreurs.push(`${ou} : la photo doit être un fichier de data/photos/ (jamais un lien vers Facebook ou un autre site)`);
+    else if (!existsSync(new URL(`../data/${a.photo}`, import.meta.url))) erreurs.push(`${ou} : fichier data/${a.photo} introuvable`);
+  }
   if (PERSO.test(a.description_courte || "")) erreurs.push(`${ou} : la description contient une adresse e-mail ou un numéro de téléphone`);
   if ((a.description_courte || "").length > 280) avertissements.push(`${ou} : description de plus de 280 caractères (à reformuler, ne pas recopier l'annonce)`);
   if (a.date_verification) {
