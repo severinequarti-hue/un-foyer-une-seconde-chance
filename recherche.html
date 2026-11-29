@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trouver son animal · Un foyer, une seconde chance</title>
+<style>
+  :root {
+    --vert: #205b46; --vert-fonce: #173e30; --vert-pale: #edf5ef; --fond: #f7f8f5;
+    --texte: #18382d; --gris: #60776c; --bord: #dce7df;
+    --rouge: #b3261e; --rouge-pale: #fdecea; --ambre: #785300; --ambre-pale: #fff2d8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fond); color: var(--texte); line-height: 1.5; }
+  header { background: var(--vert); color: #fff; padding: 24px 16px; }
+  header a { color: #fff; }
+  header h1 { margin: 6px 0 8px; font-size: clamp(24px, 6vw, 38px); line-height: 1.15; }
+  header p { margin: 0; max-width: 640px; }
+  .retour { font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  .demo { background: var(--ambre-pale); color: var(--ambre); border: 1px solid #f0d9a8; border-radius: 12px; padding: 12px 14px; margin: 0 0 16px; font-size: 15px; }
+  fieldset { border: 1px solid var(--bord); background: #fff; border-radius: 16px; padding: 16px; margin: 0 0 14px; }
+  legend { font-weight: 700; font-size: 18px; padding: 0 6px; }
+  .etape { display: inline-block; background: var(--vert); color: #fff; border-radius: 50%; width: 26px; height: 26px; text-align: center; line-height: 26px; font-size: 14px; margin-right: 6px; }
+  .q { font-weight: 600; margin: 14px 0 6px; }
+  .q:first-of-type { margin-top: 4px; }
+  .aide { color: var(--gris); font-size: 14px; margin: -2px 0 8px; }
+  .choix { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choix label, .cases label { display: flex; align-items: center; gap: 10px; border: 1px solid var(--bord); border-radius: 12px; padding: 11px 12px; cursor: pointer; background: #fff; min-height: 46px; }
+  .choix label { flex: 1 1 140px; }
+  .cases { display: grid; gap: 8px; }
+  .choix input, .cases input { width: 20px; height: 20px; accent-color: var(--vert); flex: none; margin: 0; }
+  label:has(input:checked) { border-color: var(--vert); background: var(--vert-pale); }
+  select { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #b8cfc3; border-radius: 12px; background: #fff; color: var(--texte); }
+  .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; font-weight: 600; color: var(--vert); padding: 6px 0; }
+  details h4 { margin: 14px 0 6px; font-size: 15px; color: var(--gris); text-transform: uppercase; letter-spacing: .03em; }
+  .envoyer { position: sticky; bottom: 0; padding: 12px 0 16px; background: linear-gradient(transparent, var(--fond) 30%); }
+  button.principal { width: 100%; padding: 16px; font-size: 18px; font-weight: 700; color: #fff; background: var(--vert); border: 0; border-radius: 14px; cursor: pointer; }
+  button.principal:hover { background: var(--vert-fonce); }
+  #resultats { scroll-margin-top: 12px; }
+  .bloc { margin: 26px 0 10px; }
+  .bloc h2 { margin: 0 0 4px; font-size: 22px; }
+  .bloc p { margin: 0; color: var(--gris); }
+  .carte { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 16px; margin: 10px 0; }
+  .carte.urgente { border: 2px solid var(--rouge); }
+  .carte h3 { margin: 0; font-size: 21px; }
+  .meta { color: var(--gris); margin: 2px 0 8px; font-size: 15px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+  .badge { font-size: 13px; padding: 4px 9px; border-radius: 8px; background: var(--vert-pale); color: var(--vert); font-weight: 600; }
+  .badge.rouge { background: var(--rouge); color: #fff; }
+  .badge.ambre { background: var(--ambre-pale); color: var(--ambre); }
+  .source { font-size: 14px; color: var(--rouge); margin: 0 0 8px; }
+  .carte ul { margin: 6px 0; padding-left: 20px; }
+  .carte li { margin: 2px 0; }
+  .titre-liste { font-size: 14px; font-weight: 700; margin: 10px 0 0; }
+  .lien { display: block; text-align: center; margin-top: 12px; padding: 13px; border-radius: 12px; background: var(--vert); color: #fff; text-decoration: none; font-weight: 600; }
+  .lien.inactif { background: #e3e8e4; color: var(--gris); cursor: not-allowed; }
+  .vide { background: #fff; border: 1px dashed #b8cfc3; border-radius: 16px; padding: 16px; color: var(--gris); }
+  .exclus li { margin: 6px 0; }
+  footer { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; color: var(--gris); font-size: 14px; }
+  @media (max-width: 420px) { .deux { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <a class="retour" href="index.html">← Carte des associations</a>
+  <h1>🐾 Trouver l'animal fait pour votre quotidien</h1>
+  <p>Répondez à quelques questions sur votre vie de tous les jours. Les animaux en urgence et en fourrière qui vous correspondent s'affichent en premier.</p>
+</header>
+
+<main>
+  <p id="bandeau-demo" class="demo" hidden>
+    <strong>Démonstration :</strong> les animaux affichés sont <strong>fictifs</strong>, pour montrer comment la recherche fonctionne. Les vrais animaux arriveront avec l'accord des associations.
+  </p>
+
+  <form id="profil">
+    <fieldset>
+      <legend><span class="etape">1</span>Ce que vous cherchez</legend>
+      <p class="q">Vous souhaitez…</p>
+      <div class="choix">
+        <label><input type="radio" name="mode" value="adoption"> Adopter</label>
+        <label><input type="radio" name="mode" value="accueil"> Être famille d'accueil</label>
+        <label><input type="radio" name="mode" value="les_deux" checked> Les deux</label>
+      </div>
+      <p class="q">Quel animal ?</p>
+      <div class="choix">
+        <label><input type="checkbox" name="espece" value="chat" checked> Un chat</label>
+        <label><input type="checkbox" name="espece" value="chien" checked> Un chien</label>
+      </div>
+      <div class="deux">
+        <div>
+          <p class="q"><label for="departement">Votre département</label></p>
+          <select id="departement" name="departement"></select>
+        </div>
+        <div>
+          <p class="q"><label for="distance">Jusqu'à quelle distance ?</label></p>
+          <select id="distance" name="distance">
+            <option value="30">30 km</option>
+            <option value="60" selected>60 km</option>
+            <option value="150">150 km</option>
+            <option value="400">400 km</option>
+            <option value="">Toute la France</option>
+          </select>
+        </div>
+      </div>
+      <p class="aide" style="margin-top:8px">Nous ne demandons jamais votre adresse. Rien n'est enregistré : vos réponses restent sur votre téléphone.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="etape">2</span>Votre logement</legend>
+      <div class="cases" id="cases-logement"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="etape">3</span>Votre quotidien</legend>
+      <p class="q">Si vous accueillez un chien, combien de temps de sortie par jour ?</p>
+      <div class="choix">
+        <label><input type="radio" name="activite" value="" checked> Pas concerné·e</label>
+        <label><input type="radio" name="activite" value="calme"> Sorties courtes</label>
+        <label><input type="radio" name="activite" value="modere"> Environ 1 h</label>
+        <label><input type="radio" name="activite" value="eleve"> 2 h et plus</label>
+      </div>
+      <p class="q">Cochez ce qui vous correspond</p>
+      <div class="cases" id="cases-quotidien"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="etape">4</span>Ce que vous pouvez offrir en plus</legend>
+      <p class="aide">Ce sont souvent les animaux qui attendent le plus longtemps. Cochez seulement ce que vous vous sentez vraiment capable de faire.</p>
+      <div class="cases" id="cases-oublies"></div>
+      <details>
+        <summary>Voir toutes les autres situations</summary>
+        <div id="cases-autres"></div>
+      </details>
+    </fieldset>
+
+    <fieldset>
+      <legend><span class="etape">5</span>Vos préférences (facultatif)</legend>
+      <p class="aide">Elles ne cachent aucun animal : celles qui n'y correspondent pas vous sont proposées à part, au cas où.</p>
+      <p class="q">Âge</p>
+      <div class="choix">
+        <label><input type="checkbox" name="age" value="jeune"> Jeune (moins d'1 an)</label>
+        <label><input type="checkbox" name="age" value="adulte"> Adulte</label>
+        <label><input type="checkbox" name="age" value="senior"> Senior (8 ans et plus)</label>
+      </div>
+      <p class="q">Sexe</p>
+      <div class="choix">
+        <label><input type="radio" name="sexe" value="" checked> Peu importe</label>
+        <label><input type="radio" name="sexe" value="femelle"> Femelle</label>
+        <label><input type="radio" name="sexe" value="male"> Mâle</label>
+      </div>
+      <p class="q">Taille adulte</p>
+      <div class="choix">
+        <label><input type="checkbox" name="gabarit" value="petit"> Petit</label>
+        <label><input type="checkbox" name="gabarit" value="moyen"> Moyen</label>
+        <label><input type="checkbox" name="gabarit" value="grand"> Grand</label>
+      </div>
+    </fieldset>
+
+    <div class="envoyer"><button class="principal" type="submit">Voir les animaux qui me correspondent</button></div>
+  </form>
+
+  <section id="resultats" aria-live="polite"></section>
+</main>
+
+<footer>
+  Projet indépendant. Chaque animal renvoie vers l'annonce officielle de son association : c'est elle qui décide de l'adoption ou de l'accueil. Une urgence n'est affichée que si quelqu'un l'a confirmée auprès de l'association ou de la fourrière, avec la date.
+</footer>
+
+<script type="module">
+import { CRITERIA, CRITERIA_BY_ID } from "./moteur/criteres.js";
+import { rechercher, ficheDepuisCsv, trancheAge } from "./moteur/compatibilite.js";
+import { lireCsv } from "./outils/csv.js";
+
+const NOMS_DEP = {"01":"Ain","02":"Aisne","03":"Allier","04":"Alpes-de-Haute-Provence","05":"Hautes-Alpes","06":"Alpes-Maritimes","07":"Ardèche","08":"Ardennes","09":"Ariège","10":"Aube","11":"Aude","12":"Aveyron","13":"Bouches-du-Rhône","14":"Calvados","15":"Cantal","16":"Charente","17":"Charente-Maritime","18":"Cher","19":"Corrèze","2A":"Corse-du-Sud","2B":"Haute-Corse","21":"Côte-d'Or","22":"Côtes-d'Armor","23":"Creuse","24":"Dordogne","25":"Doubs","26":"Drôme","27":"Eure","28":"Eure-et-Loir","29":"Finistère","30":"Gard","31":"Haute-Garonne","32":"Gers","33":"Gironde","34":"Hérault","35":"Ille-et-Vilaine","36":"Indre","37":"Indre-et-Loire","38":"Isère","39":"Jura","40":"Landes","41":"Loir-et-Cher","42":"Loire","43":"Haute-Loire","44":"Loire-Atlantique","45":"Loiret","46":"Lot","47":"Lot-et-Garonne","48":"Lozère","49":"Maine-et-Loire","50":"Manche","51":"Marne","52":"Haute-Marne","53":"Mayenne","54":"Meurthe-et-Moselle","55":"Meuse","56":"Morbihan","57":"Moselle","58":"Nièvre","59":"Nord","60":"Oise","61":"Orne","62":"Pas-de-Calais","63":"Puy-de-Dôme","64":"Pyrénées-Atlantiques","65":"Hautes-Pyrénées","66":"Pyrénées-Orientales","67":"Bas-Rhin","68":"Haut-Rhin","69":"Rhône","70":"Haute-Saône","71":"Saône-et-Loire","72":"Sarthe","73":"Savoie","74":"Haute-Savoie","75":"Paris","76":"Seine-Maritime","77":"Seine-et-Marne","78":"Yvelines","79":"Deux-Sèvres","80":"Somme","81":"Tarn","82":"Tarn-et-Garonne","83":"Var","84":"Vaucluse","85":"Vendée","86":"Vienne","87":"Haute-Vienne","88":"Vosges","89":"Yonne","90":"Territoire de Belfort","91":"Essonne","92":"Hauts-de-Seine","93":"Seine-Saint-Denis","94":"Val-de-Marne","95":"Val-d'Oise","971":"Guadeloupe","972":"Martinique","973":"Guyane","974":"La Réunion","976":"Mayotte"};
+
+// Questions mises en avant, avec une formulation plus simple que le référentiel.
+const LOGEMENT = [
+  ["fenced_garden", "J'ai un jardin entièrement clôturé"],
+  ["balcony_present", "J'ai un balcon ou une terrasse"],
+  ["secure_balcony", "Mon balcon et mes fenêtres sont déjà sécurisés (filet)"],
+  ["secure_balcony_required", "Je peux installer un filet avant l'arrivée d'un chat"],
+  ["no_other_animals", "Je n'ai aucun autre animal"],
+  ["ok_cats", "J'ai déjà un ou des chats"],
+  ["ok_children", "Il y a des enfants à la maison"],
+  ["quarantine_room", "Je peux laisser une pièce rien que pour lui"],
+];
+const QUOTIDIEN = [
+  ["home_presence", "Quelqu'un est à la maison la journée"],
+  ["no_pressure_home", "C'est calme chez moi (peu de passage, peu de bruit)"],
+  ["car", "J'ai une voiture"],
+  ["experienced_home", "J'ai déjà eu un chat ou un chien"],
+  ["fa_covers_costs", "Je peux payer la nourriture et la litière (accueil)"],
+];
+const OUBLIES = [
+  ["senior_care", "J'accepte un animal âgé"],
+  ["shy_cat", "J'ai la patience pour un chat craintif"],
+  ["fiv_felv_ok", "J'accepte un chat FIV+ ou FeLV+"],
+  ["big_dog", "J'accepte un grand chien ou un molosse"],
+  ["medical_care", "Je peux donner un traitement médical"],
+  ["bottle_feeding", "Je peux nourrir un bébé au biberon (toutes les 2-3 h)"],
+];
+const DEJA = new Set([...LOGEMENT, ...QUOTIDIEN, ...OUBLIES].map(([id]) => id));
+DEJA.add("activity_calm"); DEJA.add("activity_moderate"); DEJA.add("activity_high");
+const GROUPES = { logement: "Logement", soins: "Soins", comportement: "Comportement", logistique: "Organisation", rythme: "Rythme de vie" };
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const caseHtml = (id, texte) => `<label><input type="checkbox" name="cap" value="${id}"> ${esc(texte)}</label>`;
+
+$("#cases-logement").innerHTML = LOGEMENT.map(([id, t]) => caseHtml(id, t)).join("");
+$("#cases-quotidien").innerHTML = QUOTIDIEN.map(([id, t]) => caseHtml(id, t)).join("");
+$("#cases-oublies").innerHTML = OUBLIES.map(([id, t]) => caseHtml(id, t)).join("");
+$("#cases-autres").innerHTML = Object.entries(GROUPES).map(([g, titre]) => {
+  const items = CRITERIA.filter((c) => c.group === g && !DEJA.has(c.id));
+  if (!items.length) return "";
+  return `<h4>${titre}</h4><div class="cases">${items.map((c) => caseHtml(c.id, c.fa + (c.species ? ` (${c.species})` : ""))).join("")}</div>`;
+}).join("");
+
+// ---------- Données ----------
+const aujourdhui = new Date();
+let animaux = [], centres = {}, demo = false;
+
+async function charger() {
+  const [deps, csv] = await Promise.all([
+    fetch("data/departements.json").then((r) => r.json()),
+    fetch("data/animaux.csv").then((r) => (r.ok ? r.text() : "")).catch(() => ""),
+  ]);
+  centres = deps.centres;
+  animaux = lireCsv(csv).map(ficheDepuisCsv);
+  if (!animaux.length) {
+    const { animauxDemo } = await import("./data/exemples-demo.js");
+    animaux = animauxDemo(aujourdhui);
+    demo = true;
+    $("#bandeau-demo").hidden = false;
+  }
+  const sel = $("#departement");
+  sel.innerHTML = `<option value="">Choisir…</option>` + Object.keys(centres).sort()
+    .map((d) => `<option value="${d}">${d} · ${esc(NOMS_DEP[d] ?? "")}</option>`).join("");
+  sel.value = "92";
+}
+
+// ---------- Profil ----------
+function lireProfil() {
+  const f = new FormData($("#profil"));
+  const capacites = new Set(f.getAll("cap"));
+  const act = f.get("activite");
+  if (act === "calme" || act === "modere" || act === "eleve") capacites.add("activity_calm");
+  if (act === "modere" || act === "eleve") capacites.add("activity_moderate");
+  if (act === "eleve") { capacites.add("activity_high"); capacites.add("mental_work"); }
+  return {
+    mode: f.get("mode") || "les_deux",
+    especes: f.getAll("espece"),
+    departement: f.get("departement"),
+    distance_max_km: Number(f.get("distance")) || null,
+    capacites: [...capacites],
+    preferences: { age: f.getAll("age"), sexe: f.get("sexe") || null, gabarit: f.getAll("gabarit") },
+  };
+}
+
+// ---------- Affichage ----------
+function ageTexte(m) {
+  if (m == null || !Number.isFinite(m)) return "";
+  if (m < 12) return `${m} mois`;
+  const a = Math.floor(m / 12);
+  return `${a} an${a > 1 ? "s" : ""}`;
+}
+const dateFr = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+function joursRestants(iso) {
+  const j = Math.round((new Date(iso + "T12:00:00") - new Date(aujourdhui.toISOString().slice(0, 10) + "T12:00:00")) / 86400000);
+  return j <= 0 ? "dernier jour" : j === 1 ? "reste 1 jour" : `reste ${j} jours`;
+}
+
+function carte(e) {
+  const a = e.animal;
+  const urgente = e.priorite < 2;
+  const badges = [];
+  if (a.urgence === "fourriere" && urgente) badges.push(`<span class="badge rouge">🚨 Fourrière${a.urgence_date_limite ? " · " + joursRestants(a.urgence_date_limite) : ""}</span>`);
+  else if (a.urgence === "urgence_confirmee" && urgente) badges.push(`<span class="badge rouge">🚨 Urgence confirmée</span>`);
+  const nb = e.raisons.length + e.points_attention.length;
+  badges.push(`<span class="badge">${nb ? `Besoins couverts : ${e.raisons.length} sur ${nb}` : "Pas de besoin particulier"}</span>`);
+  badges.push(`<span class="badge">${a.mode === "adoption" ? "À adopter" : a.mode === "accueil" ? "Famille d'accueil" : "Adoption ou accueil"}</span>`);
+  if (trancheAge(a) === "senior") badges.push(`<span class="badge ambre">Senior</span>`);
+  if (e.ecarts.length) badges.push(`<span class="badge ambre">Hors de vos préférences : ${esc(e.ecarts.join(", "))}</span>`);
+
+  const infos = [a.espece === "chat" ? (a.sexe === "femelle" ? "Chatte" : "Chat") : (a.sexe === "femelle" ? "Chienne" : "Chien"),
+    ageTexte(a.age_mois), a.gabarit_adulte ? `taille adulte ${a.gabarit_adulte}` : ""].filter(Boolean).join(" · ");
+  const lieu = `${a.ville ? esc(a.ville) + ", " : ""}${esc(a.departement)}${NOMS_DEP[a.departement] ? " " + esc(NOMS_DEP[a.departement]) : ""}${e.distance_km != null ? ` · environ ${e.distance_km} km` : ""}`;
+
+  let source = "";
+  if (urgente && a.urgence === "fourriere" && a.urgence_date_limite) source += `Date limite : ${esc(dateFr(a.urgence_date_limite))}. `;
+  if (urgente) source += `Confirmé par ${esc(a.urgence_confirmee_par)}.`;
+
+  const lien = a.demo
+    ? `<span class="lien inactif">Animal fictif : pas d'annonce</span>`
+    : `<a class="lien" href="${esc(a.annonce_url)}" target="_blank" rel="noopener">Voir l'annonce chez ${esc(a.association)} ↗</a>`;
+
+  return `<article class="carte${urgente ? " urgente" : ""}">
+    <h3>${esc(a.nom)}</h3>
+    <p class="meta">${esc(infos)}<br>${lieu}<br>${esc(a.association)}</p>
+    <div class="badges">${badges.join("")}</div>
+    ${source ? `<p class="source">${source}</p>` : ""}
+    ${a.description_courte ? `<p>${esc(a.description_courte)}</p>` : ""}
+    ${e.raisons.length ? `<p class="titre-liste">✅ Vous pouvez lui offrir</p><ul>${e.raisons.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+    ${e.points_attention.length ? `<p class="titre-liste">💬 À voir avec l'association</p><ul>${e.points_attention.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+    ${lien}
+  </article>`;
+}
+
+function bloc(titre, sousTitre, liste, videTexte) {
+  return `<div class="bloc"><h2>${titre}</h2>${sousTitre ? `<p>${sousTitre}</p>` : ""}</div>` +
+    (liste.length ? liste.map(carte).join("") : `<p class="vide">${videTexte}</p>`);
+}
+
+function afficher() {
+  const profil = lireProfil();
+  const tous = rechercher(animaux, profil, { centres, aujourdhui }, { maxSuggestions: Infinity });
+  const exclus = tous.exclus;
+  // Une urgence compatible avec le quotidien reste en haut, même hors des préférences de cœur.
+  const urgents = [...tous.resultats, ...tous.suggestions].filter((e) => e.priorite < 2)
+    .sort((a, b) => a.priorite - b.priorite || (a.animal.urgence_date_limite || "9999").localeCompare(b.animal.urgence_date_limite || "9999") || b.score - a.score);
+  const autres = tous.resultats.filter((e) => e.priorite === 2);
+  const suggestions = tous.suggestions.filter((e) => e.priorite === 2).slice(0, 5);
+
+  let html = bloc("🚨 Urgences qui vous correspondent", "Sorties de fourrière d'abord, la date limite la plus proche en premier.", urgents,
+    "Aucune urgence compatible avec vos réponses pour le moment.");
+  html += bloc("Ils vous correspondent", "", autres, "Aucun autre animal compatible pour le moment.");
+  if (suggestions.length) html += bloc("💡 Vous n'y auriez peut-être pas pensé", "Ces animaux conviennent à votre quotidien, mais pas à vos préférences d'âge, de sexe ou de taille.", suggestions, "");
+
+  if (exclus.length) {
+    html += `<details class="bloc"><summary>Pourquoi ${exclus.length > 1 ? `${exclus.length} animaux ne sont pas proposés` : "1 animal n'est pas proposé"}</summary><ul class="exclus">` +
+      exclus.map((e) => `<li><strong>${esc(e.animal.nom)}</strong> : ${esc(e.exclusions.join(" ; "))}</li>`).join("") + `</ul></details>`;
+  }
+  $("#resultats").innerHTML = html;
+  $("#resultats").scrollIntoView({ behavior: "smooth" });
+}
+
+$("#profil").addEventListener("submit", (ev) => { ev.preventDefault(); afficher(); });
+charger().catch((err) => {
+  $("#resultats").innerHTML = `<p class="vide">Impossible de charger les animaux (${esc(err.message)}).</p>`;
+});
+</script>
+</body>
+</html>
